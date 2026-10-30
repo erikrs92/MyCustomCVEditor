@@ -1,0 +1,23 @@
+/* Barra lateral oscura con foto: layout-specific rules. */
+
+  .t-side{display:flex;min-height:297mm}
+
+  .t-side aside{width:34%;background:var(--side);color:#fff;padding:12mm 8mm;text-align:left}
+
+  .t-side aside .photo{display:block;margin:0 auto 10px;width:36mm;height:36mm}
+
+  .t-side aside h1{font-size:1.6em;text-align:center}
+.t-side aside .role{color:#fff;text-align:center;border-bottom:1px solid #fff6;padding-bottom:10px}
+
+  .t-side aside h2{color:#fff;border:0;font-size:1em;margin:var(--gap) 0 4px}
+
+  .t-side aside .chips span{background:#fff2}
+
+  .t-side aside .bars .bar i{background:#fff4}
+.t-side aside .bars .bar i::after{background:#fff}
+
+  .t-side main{flex:1;padding:12mm 9mm}
+
+  .t-A:not(.v-cinta) aside .dots u,.t-side aside .dots u{background:#fff4}
+
+  .t-A:not(.v-cinta) aside .dots u.on,.t-side aside .dots u.on{background:#fff}

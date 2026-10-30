@@ -1,0 +1,3 @@
+/* Cabecera oscura, títulos dorados: preset-specific details; colors inherit from the editor. */
+.cv.preset-40 .fh .role{letter-spacing:.01em}
+.cv.preset-40 .fh.h-dark h1{text-shadow:0 1px 0 #0002}

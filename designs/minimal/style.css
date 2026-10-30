@@ -1,0 +1,15 @@
+/* Minimalista: layout-specific rules. */
+
+  .t-minimal{padding:20mm;text-align:center}
+
+  .t-minimal h2{border:0;text-align:center;color:#111;letter-spacing:.2em}
+
+  .t-minimal .entry{text-align:left}
+
+  .t-minimal .photo{margin-bottom:8px}
+
+  .t-minimal .contact span{display:inline}
+
+  .t-minimal .contact span+span::before{content:" · "}
+
+  .t-minimal .chips span{background:none;color:#222;border:1px solid var(--accent)}

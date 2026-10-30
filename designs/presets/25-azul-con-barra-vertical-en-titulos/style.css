@@ -1,0 +1,3 @@
+/* Azul con barra vertical en títulos: preset-specific details; colors inherit from the editor. */
+.cv.preset-24 .fh .role{letter-spacing:.01em}
+.cv.preset-24 section.ts-bar>h2{padding-top:2px;padding-bottom:2px}

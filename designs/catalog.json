@@ -1,0 +1,550 @@
+[
+  {
+    "id": "classic",
+    "name": "Clásica",
+    "category": "Plantillas",
+    "css": "designs/classic/style.css",
+    "thumbnail": "designs/classic/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "modern",
+    "name": "Moderna (barra lateral)",
+    "category": "Plantillas",
+    "css": "designs/modern/style.css",
+    "thumbnail": "designs/modern/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "minimal",
+    "name": "Minimalista",
+    "category": "Plantillas",
+    "css": "designs/minimal/style.css",
+    "thumbnail": "designs/minimal/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "banner",
+    "name": "Banner con color (2 columnas)",
+    "category": "Plantillas",
+    "css": "designs/banner/style.css",
+    "thumbnail": "designs/banner/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "side",
+    "name": "Barra lateral oscura con foto",
+    "category": "Plantillas",
+    "css": "designs/side/style.css",
+    "thumbnail": "designs/side/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "right",
+    "name": "Elegante (fechas a la derecha)",
+    "category": "Plantillas",
+    "css": "designs/right/style.css",
+    "thumbnail": "designs/right/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "cinta",
+    "name": "Lateral claro + cinta de color",
+    "category": "Plantillas",
+    "css": "designs/cinta/style.css",
+    "thumbnail": "designs/cinta/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "gris",
+    "name": "Lateral oscuro + foto con marco",
+    "category": "Plantillas",
+    "css": "designs/gris/style.css",
+    "thumbnail": "designs/gris/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "color",
+    "name": "Cabecera oscura + lateral de color",
+    "category": "Plantillas",
+    "css": "designs/color/style.css",
+    "thumbnail": "designs/color/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "foto",
+    "name": "Lateral con foto redonda",
+    "category": "Plantillas",
+    "css": "designs/foto/style.css",
+    "thumbnail": "designs/foto/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "franja",
+    "name": "Franja de color lateral",
+    "category": "Plantillas",
+    "css": "designs/franja/style.css",
+    "thumbnail": "designs/franja/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "linea",
+    "name": "Una columna con línea de color",
+    "category": "Plantillas",
+    "css": "designs/linea/style.css",
+    "thumbnail": "designs/linea/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "barra",
+    "name": "Barra superior + secciones con etiqueta",
+    "category": "Plantillas",
+    "css": "designs/barra/style.css",
+    "thumbnail": "designs/barra/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "limpia",
+    "name": "Limpia en negro",
+    "category": "Plantillas",
+    "css": "designs/limpia/style.css",
+    "thumbnail": "designs/limpia/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "serif",
+    "name": "Serif centrada",
+    "category": "Plantillas",
+    "css": "designs/serif/style.css",
+    "thumbnail": "designs/serif/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "centro",
+    "name": "Cabecera centrada de color",
+    "category": "Plantillas",
+    "css": "designs/centro/style.css",
+    "thumbnail": "designs/centro/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "etiq",
+    "name": "Secciones con etiqueta a la izquierda",
+    "category": "Plantillas",
+    "css": "designs/etiq/style.css",
+    "thumbnail": "designs/etiq/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "free",
+    "name": "Libre (zonas configurables)",
+    "category": "Plantillas",
+    "css": "designs/free/style.css",
+    "thumbnail": "designs/free/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "ats",
+    "name": "ATS (una columna, texto plano)",
+    "category": "Plantillas",
+    "css": "designs/ats/style.css",
+    "thumbnail": "designs/ats/thumbnail.svg",
+    "kind": "template"
+  },
+  {
+    "id": "preset-0",
+    "name": "Cuadrícula con pestañas (azul)",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/01-cuadricula-con-pestanas-azul/style.css",
+    "thumbnail": "designs/presets/01-cuadricula-con-pestanas-azul/thumbnail.svg",
+    "kind": "preset",
+    "index": 0
+  },
+  {
+    "id": "preset-1",
+    "name": "Rosa con foto redonda arriba",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/02-rosa-con-foto-redonda-arriba/style.css",
+    "thumbnail": "designs/presets/02-rosa-con-foto-redonda-arriba/thumbnail.svg",
+    "kind": "preset",
+    "index": 1
+  },
+  {
+    "id": "preset-2",
+    "name": "Verde oscuro, barra derecha",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/03-verde-oscuro-barra-derecha/style.css",
+    "thumbnail": "designs/presets/03-verde-oscuro-barra-derecha/thumbnail.svg",
+    "kind": "preset",
+    "index": 2
+  },
+  {
+    "id": "preset-3",
+    "name": "Línea de tiempo azul",
+    "category": "Línea de tiempo",
+    "css": "designs/presets/04-linea-de-tiempo-azul/style.css",
+    "thumbnail": "designs/presets/04-linea-de-tiempo-azul/thumbnail.svg",
+    "kind": "preset",
+    "index": 3
+  },
+  {
+    "id": "preset-4",
+    "name": "Beige con punto y línea",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/05-beige-con-punto-y-linea/style.css",
+    "thumbnail": "designs/presets/05-beige-con-punto-y-linea/thumbnail.svg",
+    "kind": "preset",
+    "index": 4
+  },
+  {
+    "id": "preset-5",
+    "name": "Naranja con barra derecha",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/06-naranja-con-barra-derecha/style.css",
+    "thumbnail": "designs/presets/06-naranja-con-barra-derecha/thumbnail.svg",
+    "kind": "preset",
+    "index": 5
+  },
+  {
+    "id": "preset-6",
+    "name": "Crema elegante (nombre en color)",
+    "category": "Clásicos serif",
+    "css": "designs/presets/07-crema-elegante-nombre-en-color/style.css",
+    "thumbnail": "designs/presets/07-crema-elegante-nombre-en-color/thumbnail.svg",
+    "kind": "preset",
+    "index": 6
+  },
+  {
+    "id": "preset-7",
+    "name": "Verde lima con etiquetas de fecha",
+    "category": "Títulos con fondo o etiqueta",
+    "css": "designs/presets/08-verde-lima-con-etiquetas-de-fecha/style.css",
+    "thumbnail": "designs/presets/08-verde-lima-con-etiquetas-de-fecha/thumbnail.svg",
+    "kind": "preset",
+    "index": 7
+  },
+  {
+    "id": "preset-8",
+    "name": "Clásica negra centrada",
+    "category": "Clásicos serif",
+    "css": "designs/presets/09-clasica-negra-centrada/style.css",
+    "thumbnail": "designs/presets/09-clasica-negra-centrada/thumbnail.svg",
+    "kind": "preset",
+    "index": 8
+  },
+  {
+    "id": "preset-9",
+    "name": "Banda azul claro",
+    "category": "Cabecera de color",
+    "css": "designs/presets/10-banda-azul-claro/style.css",
+    "thumbnail": "designs/presets/10-banda-azul-claro/thumbnail.svg",
+    "kind": "preset",
+    "index": 9
+  },
+  {
+    "id": "preset-10",
+    "name": "Minimal negro con divisor",
+    "category": "Minimal / una columna",
+    "css": "designs/presets/11-minimal-negro-con-divisor/style.css",
+    "thumbnail": "designs/presets/11-minimal-negro-con-divisor/thumbnail.svg",
+    "kind": "preset",
+    "index": 10
+  },
+  {
+    "id": "preset-11",
+    "name": "Línea de tiempo celeste, sin barra",
+    "category": "Línea de tiempo",
+    "css": "designs/presets/12-linea-de-tiempo-celeste-sin-barra/style.css",
+    "thumbnail": "designs/presets/12-linea-de-tiempo-celeste-sin-barra/thumbnail.svg",
+    "kind": "preset",
+    "index": 11
+  },
+  {
+    "id": "preset-12",
+    "name": "Celeste con puntos de nivel",
+    "category": "Minimal / una columna",
+    "css": "designs/presets/13-celeste-con-puntos-de-nivel/style.css",
+    "thumbnail": "designs/presets/13-celeste-con-puntos-de-nivel/thumbnail.svg",
+    "kind": "preset",
+    "index": 12
+  },
+  {
+    "id": "preset-13",
+    "name": "Serif doble línea centrada",
+    "category": "Clásicos serif",
+    "css": "designs/presets/14-serif-doble-linea-centrada/style.css",
+    "thumbnail": "designs/presets/14-serif-doble-linea-centrada/thumbnail.svg",
+    "kind": "preset",
+    "index": 13
+  },
+  {
+    "id": "preset-14",
+    "name": "Barra menta con perfil",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/15-barra-menta-con-perfil/style.css",
+    "thumbnail": "designs/presets/15-barra-menta-con-perfil/thumbnail.svg",
+    "kind": "preset",
+    "index": 14
+  },
+  {
+    "id": "preset-15",
+    "name": "Barra azul intenso",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/16-barra-azul-intenso/style.css",
+    "thumbnail": "designs/presets/16-barra-azul-intenso/thumbnail.svg",
+    "kind": "preset",
+    "index": 15
+  },
+  {
+    "id": "preset-16",
+    "name": "Rojo con títulos rellenos",
+    "category": "Títulos con fondo o etiqueta",
+    "css": "designs/presets/17-rojo-con-titulos-rellenos/style.css",
+    "thumbnail": "designs/presets/17-rojo-con-titulos-rellenos/thumbnail.svg",
+    "kind": "preset",
+    "index": 16
+  },
+  {
+    "id": "preset-17",
+    "name": "Lila con títulos en banda",
+    "category": "Títulos con fondo o etiqueta",
+    "css": "designs/presets/18-lila-con-titulos-en-banda/style.css",
+    "thumbnail": "designs/presets/18-lila-con-titulos-en-banda/thumbnail.svg",
+    "kind": "preset",
+    "index": 17
+  },
+  {
+    "id": "preset-18",
+    "name": "Dorado con barra lateral",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/19-dorado-con-barra-lateral/style.css",
+    "thumbnail": "designs/presets/19-dorado-con-barra-lateral/thumbnail.svg",
+    "kind": "preset",
+    "index": 18
+  },
+  {
+    "id": "preset-19",
+    "name": "Verde azulado con foto",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/20-verde-azulado-con-foto/style.css",
+    "thumbnail": "designs/presets/20-verde-azulado-con-foto/thumbnail.svg",
+    "kind": "preset",
+    "index": 19
+  },
+  {
+    "id": "preset-20",
+    "name": "Clásico azul, títulos con línea",
+    "category": "Clásicos serif",
+    "css": "designs/presets/21-clasico-azul-titulos-con-linea/style.css",
+    "thumbnail": "designs/presets/21-clasico-azul-titulos-con-linea/thumbnail.svg",
+    "kind": "preset",
+    "index": 20
+  },
+  {
+    "id": "preset-21",
+    "name": "Naranja, nombre en color",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/22-naranja-nombre-en-color/style.css",
+    "thumbnail": "designs/presets/22-naranja-nombre-en-color/thumbnail.svg",
+    "kind": "preset",
+    "index": 21
+  },
+  {
+    "id": "preset-22",
+    "name": "Cabecera oscura minimal",
+    "category": "Cabecera de color",
+    "css": "designs/presets/23-cabecera-oscura-minimal/style.css",
+    "thumbnail": "designs/presets/23-cabecera-oscura-minimal/thumbnail.svg",
+    "kind": "preset",
+    "index": 22
+  },
+  {
+    "id": "preset-23",
+    "name": "Azul petróleo, nombre grande",
+    "category": "Minimal / una columna",
+    "css": "designs/presets/24-azul-petroleo-nombre-grande/style.css",
+    "thumbnail": "designs/presets/24-azul-petroleo-nombre-grande/thumbnail.svg",
+    "kind": "preset",
+    "index": 23
+  },
+  {
+    "id": "preset-24",
+    "name": "Azul con barra vertical en títulos",
+    "category": "Títulos con fondo o etiqueta",
+    "css": "designs/presets/25-azul-con-barra-vertical-en-titulos/style.css",
+    "thumbnail": "designs/presets/25-azul-con-barra-vertical-en-titulos/thumbnail.svg",
+    "kind": "preset",
+    "index": 24
+  },
+  {
+    "id": "preset-25",
+    "name": "Banda amarilla serif",
+    "category": "Cabecera de color",
+    "css": "designs/presets/26-banda-amarilla-serif/style.css",
+    "thumbnail": "designs/presets/26-banda-amarilla-serif/thumbnail.svg",
+    "kind": "preset",
+    "index": 25
+  },
+  {
+    "id": "preset-26",
+    "name": "Crema serif con fecha en línea",
+    "category": "Clásicos serif",
+    "css": "designs/presets/27-crema-serif-con-fecha-en-linea/style.css",
+    "thumbnail": "designs/presets/27-crema-serif-con-fecha-en-linea/thumbnail.svg",
+    "kind": "preset",
+    "index": 26
+  },
+  {
+    "id": "preset-27",
+    "name": "Salmón centrado, barra derecha",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/28-salmon-centrado-barra-derecha/style.css",
+    "thumbnail": "designs/presets/28-salmon-centrado-barra-derecha/thumbnail.svg",
+    "kind": "preset",
+    "index": 27
+  },
+  {
+    "id": "preset-28",
+    "name": "Verde con fechas en etiqueta",
+    "category": "Títulos con fondo o etiqueta",
+    "css": "designs/presets/29-verde-con-fechas-en-etiqueta/style.css",
+    "thumbnail": "designs/presets/29-verde-con-fechas-en-etiqueta/thumbnail.svg",
+    "kind": "preset",
+    "index": 28
+  },
+  {
+    "id": "preset-29",
+    "name": "Barra clara, negro y barras",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/30-barra-clara-negro-y-barras/style.css",
+    "thumbnail": "designs/presets/30-barra-clara-negro-y-barras/thumbnail.svg",
+    "kind": "preset",
+    "index": 29
+  },
+  {
+    "id": "preset-30",
+    "name": "Barra oscura con acento amarillo",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/31-barra-oscura-con-acento-amarillo/style.css",
+    "thumbnail": "designs/presets/31-barra-oscura-con-acento-amarillo/thumbnail.svg",
+    "kind": "preset",
+    "index": 30
+  },
+  {
+    "id": "preset-31",
+    "name": "Cabecera oscura, títulos rellenos",
+    "category": "Cabecera de color",
+    "css": "designs/presets/32-cabecera-oscura-titulos-rellenos/style.css",
+    "thumbnail": "designs/presets/32-cabecera-oscura-titulos-rellenos/thumbnail.svg",
+    "kind": "preset",
+    "index": 31
+  },
+  {
+    "id": "preset-32",
+    "name": "Barra naranja grande",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/33-barra-naranja-grande/style.css",
+    "thumbnail": "designs/presets/33-barra-naranja-grande/thumbnail.svg",
+    "kind": "preset",
+    "index": 32
+  },
+  {
+    "id": "preset-33",
+    "name": "Cabecera oscura, títulos azules",
+    "category": "Cabecera de color",
+    "css": "designs/presets/34-cabecera-oscura-titulos-azules/style.css",
+    "thumbnail": "designs/presets/34-cabecera-oscura-titulos-azules/thumbnail.svg",
+    "kind": "preset",
+    "index": 33
+  },
+  {
+    "id": "preset-34",
+    "name": "Cabecera gris oscuro con línea de tiempo",
+    "category": "Línea de tiempo",
+    "css": "designs/presets/35-cabecera-gris-oscuro-con-linea-de-tiempo/style.css",
+    "thumbnail": "designs/presets/35-cabecera-gris-oscuro-con-linea-de-tiempo/thumbnail.svg",
+    "kind": "preset",
+    "index": 34
+  },
+  {
+    "id": "preset-35",
+    "name": "Coral con barra derecha clara",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/36-coral-con-barra-derecha-clara/style.css",
+    "thumbnail": "designs/presets/36-coral-con-barra-derecha-clara/thumbnail.svg",
+    "kind": "preset",
+    "index": 35
+  },
+  {
+    "id": "preset-36",
+    "name": "Barra gris violeta con foto",
+    "category": "Barra lateral de color",
+    "css": "designs/presets/37-barra-gris-violeta-con-foto/style.css",
+    "thumbnail": "designs/presets/37-barra-gris-violeta-con-foto/thumbnail.svg",
+    "kind": "preset",
+    "index": 36
+  },
+  {
+    "id": "preset-37",
+    "name": "Línea de tiempo con títulos grandes",
+    "category": "Línea de tiempo",
+    "css": "designs/presets/38-linea-de-tiempo-con-titulos-grandes/style.css",
+    "thumbnail": "designs/presets/38-linea-de-tiempo-con-titulos-grandes/thumbnail.svg",
+    "kind": "preset",
+    "index": 37
+  },
+  {
+    "id": "preset-38",
+    "name": "Cabecera oscura, títulos con etiqueta",
+    "category": "Cabecera de color",
+    "css": "designs/presets/39-cabecera-oscura-titulos-con-etiqueta/style.css",
+    "thumbnail": "designs/presets/39-cabecera-oscura-titulos-con-etiqueta/thumbnail.svg",
+    "kind": "preset",
+    "index": 38
+  },
+  {
+    "id": "preset-39",
+    "name": "Violeta con cabecera suave centrada",
+    "category": "Clásicos serif",
+    "css": "designs/presets/40-violeta-con-cabecera-suave-centrada/style.css",
+    "thumbnail": "designs/presets/40-violeta-con-cabecera-suave-centrada/thumbnail.svg",
+    "kind": "preset",
+    "index": 39
+  },
+  {
+    "id": "preset-40",
+    "name": "Cabecera oscura, títulos dorados",
+    "category": "Cabecera de color",
+    "css": "designs/presets/41-cabecera-oscura-titulos-dorados/style.css",
+    "thumbnail": "designs/presets/41-cabecera-oscura-titulos-dorados/thumbnail.svg",
+    "kind": "preset",
+    "index": 40
+  },
+  {
+    "id": "preset-41",
+    "name": "Serif con líneas finas",
+    "category": "Clásicos serif",
+    "css": "designs/presets/42-serif-con-lineas-finas/style.css",
+    "thumbnail": "designs/presets/42-serif-con-lineas-finas/thumbnail.svg",
+    "kind": "preset",
+    "index": 41
+  },
+  {
+    "id": "preset-42",
+    "name": "Naranja centrado, dos columnas",
+    "category": "Minimal / una columna",
+    "css": "designs/presets/43-naranja-centrado-dos-columnas/style.css",
+    "thumbnail": "designs/presets/43-naranja-centrado-dos-columnas/thumbnail.svg",
+    "kind": "preset",
+    "index": 42
+  },
+  {
+    "id": "preset-43",
+    "name": "Barra centrada negra",
+    "category": "Barra lateral clara",
+    "css": "designs/presets/44-barra-centrada-negra/style.css",
+    "thumbnail": "designs/presets/44-barra-centrada-negra/thumbnail.svg",
+    "kind": "preset",
+    "index": 43
+  }
+]

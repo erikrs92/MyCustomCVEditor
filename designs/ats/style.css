@@ -1,0 +1,11 @@
+/* ATS (una columna, texto plano): layout-specific rules. */
+
+  .t-ats{padding:18mm}
+
+  .t-ats h2{color:#111;border-bottom:1px solid #111}
+
+  .t-ats .role{color:#111}
+
+  .t-ats .contact span{display:inline}
+
+  .t-ats .contact span+span::before{content:" | "}

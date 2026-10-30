@@ -1,0 +1,15 @@
+/* Barra superior + secciones con etiqueta: layout-specific rules. */
+
+  .t-B{padding:14mm 16mm}
+
+  .t-B .xh{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:8px;margin-bottom:4px}
+
+  .t-B .photo{border-radius:0;width:30mm;height:36mm}
+
+  .t-B .contact span{display:inline}
+.t-B .contact span+span::before{content:" | ";color:#999}
+
+  .v-barra{border-top:7mm solid var(--accent)}
+.v-barra h1{text-transform:uppercase;color:var(--accent)}
+
+  .v-etiq h2,.v-barra h2{border:0;margin:0;text-transform:none;letter-spacing:0;font-size:1.1em}

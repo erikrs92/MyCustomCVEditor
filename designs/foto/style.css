@@ -1,0 +1,32 @@
+/* Lateral con foto redonda: layout-specific rules. */
+
+  /* plantillas nuevas */
+  .t-A{display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto 1fr;min-height:297mm}
+
+  .t-A aside{grid-column:1;grid-row:1/3;padding:10mm 7mm;background:var(--side);color:#fff}
+
+  .t-A .xh{grid-column:2;grid-row:1;padding:12mm 9mm 0}
+
+  .t-A main{grid-column:2;grid-row:2;padding:0 9mm 12mm}
+
+  .t-A .photo{display:block;width:36mm;height:36mm;border-radius:0;margin:0 auto 10px}
+
+  .t-A aside h2{color:inherit;border-color:#fff6;font-size:.95em}
+
+  .t-A aside .contact span{display:block;margin:3px 0;font-size:.9em}
+
+  .t-A aside .chips span{background:#fff2;color:inherit}
+
+  .t-A aside .bars .bar i{background:#fff4}
+.t-A aside .bars .bar i::after{background:#fff}
+
+  .t-A .xh .role{color:#555;font-weight:700}
+
+  .v-foto .photo,.v-franja .photo{border-radius:50%}
+
+  .v-foto .xh h1{color:var(--accent)}
+.v-foto main h2{border:0;border-left:4px solid var(--accent);padding-left:8px}
+
+  .t-A:not(.v-cinta) aside .dots u,.t-side aside .dots u{background:#fff4}
+
+  .t-A:not(.v-cinta) aside .dots u.on,.t-side aside .dots u.on{background:#fff}

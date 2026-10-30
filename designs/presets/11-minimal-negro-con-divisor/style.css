@@ -1,0 +1,4 @@
+/* Minimal negro con divisor: preset-specific details; colors inherit from the editor. */
+.cv.preset-10 .fh .role{letter-spacing:.01em}
+.cv.preset-10.dv .fb>aside{border-right:1px solid #cfd4dc}
+.cv.preset-10 section.ts-short>h2::after{width:32px}

@@ -1,0 +1,4 @@
+/* Cabecera oscura, títulos rellenos: preset-specific details; colors inherit from the editor. */
+.cv.preset-31 .fh .role{letter-spacing:.01em}
+.cv.preset-31 section.ts-fill>h2{border-radius:2px}
+.cv.preset-31 .fh.h-dark h1{text-shadow:0 1px 0 #0002}

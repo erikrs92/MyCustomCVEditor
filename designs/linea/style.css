@@ -1,0 +1,13 @@
+/* Una columna con línea de color: layout-specific rules. */
+
+  .t-B{padding:14mm 16mm}
+
+  .t-B .xh{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:8px;margin-bottom:4px}
+
+  .t-B .photo{border-radius:0;width:30mm;height:36mm}
+
+  .t-B .contact span{display:inline}
+.t-B .contact span+span::before{content:" | ";color:#999}
+
+  .v-linea .xh{border-bottom:2px solid var(--accent)}
+.v-linea h1{color:var(--accent)}

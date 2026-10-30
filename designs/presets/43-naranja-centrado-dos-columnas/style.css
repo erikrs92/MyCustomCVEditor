@@ -1,0 +1,4 @@
+/* Naranja centrado, dos columnas: preset-specific details; colors inherit from the editor. */
+.cv.preset-42 .fh .role{letter-spacing:.01em}
+.cv.preset-42 .fh.hc .hrow{text-align:center}
+.cv.preset-42 section.ts-thin>h2{border-bottom-width:1px}

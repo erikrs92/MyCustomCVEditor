@@ -1,0 +1,16 @@
+/* Cabecera centrada de color: layout-specific rules. */
+
+  .t-B{padding:14mm 16mm}
+
+  .t-B .xh{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:8px;margin-bottom:4px}
+
+  .t-B .photo{border-radius:0;width:30mm;height:36mm}
+
+  .t-B .contact span{display:inline}
+.t-B .contact span+span::before{content:" | ";color:#999}
+
+  .v-centro{padding-top:0}
+.v-centro .xh{flex-direction:column;text-align:center;background:var(--accent);color:#fff;margin:0 -16mm 6px;padding:12mm 16mm 8mm}
+
+  .v-centro .role,.v-centro .contact{color:#fff}
+.v-centro .contact span+span::before{color:#fff9}

@@ -1,0 +1,17 @@
+/* Elegante (fechas a la derecha): layout-specific rules. */
+
+  .t-right{padding:18mm}
+
+  .t-right header{border-bottom:1px solid #bbb;padding-bottom:8px}
+
+  .t-right .role{color:#555}
+
+  .t-right .contact{color:#666}
+.t-right .contact span{display:inline}
+.t-right .contact span+span::before{content:" | "}
+
+  .t-right h2{color:#111;border-bottom:1px solid #bbb;text-transform:none;letter-spacing:0;font-size:1.15em}
+
+  .t-right .entry small{display:flex;justify-content:space-between;gap:12px}
+
+  .t-right .ed::before{content:none}

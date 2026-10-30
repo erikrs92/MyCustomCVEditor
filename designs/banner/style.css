@@ -1,0 +1,26 @@
+/* Banner con color (2 columnas): layout-specific rules. */
+
+  .t-banner{padding:8mm}
+
+  .t-banner header{display:flex;background:var(--accent);color:#111;align-items:stretch}
+
+  .t-banner header .photo{border-radius:0;width:34mm;height:auto;min-height:34mm}
+
+  .t-banner .hd{padding:5mm 6mm}
+
+  .t-banner .role{color:#111;font-weight:700;font-size:1.2em;margin-bottom:6px}
+
+  .t-banner .contact span{display:inline}
+.t-banner .contact span+span::before{content:" | "}
+
+  .t-banner .cols{display:flex;gap:8mm;margin-top:6mm}
+
+  .t-banner aside{width:32%}
+.t-banner main{flex:1}
+
+  .t-banner h2{color:#111;border:0;text-transform:none;letter-spacing:0;font-size:1.45em;margin-top:var(--gap)}
+
+  .t-banner aside .chips span{background:none;color:#111;border-bottom:3px solid #111;border-radius:0;display:block;padding:3px 0;margin:6px 0}
+
+  .t-banner .bars .bar i{background:#0002}
+.t-banner .bars .bar i::after{background:#111}

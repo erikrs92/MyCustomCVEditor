@@ -1,0 +1,3 @@
+/* Rojo con títulos rellenos: preset-specific details; colors inherit from the editor. */
+.cv.preset-16 .fh .role{letter-spacing:.01em}
+.cv.preset-16 section.ts-fill>h2{border-radius:2px}

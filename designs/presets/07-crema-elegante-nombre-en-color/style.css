@@ -1,0 +1,4 @@
+/* Crema elegante (nombre en color): preset-specific details; colors inherit from the editor. */
+.cv.preset-6 .fh .role{letter-spacing:.01em}
+.cv.preset-6.na .fh h1{color:var(--accent)}
+.cv.preset-6.ds-tag .ed{font-weight:600}

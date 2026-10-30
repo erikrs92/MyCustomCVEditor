@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creador de CV</title>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" id="designLayoutCss" href="designs/modern/style.css">
+<link rel="stylesheet" id="designVariantCss">
+</head>
+<body>
+<div id="panel">
+  <div id="dragbar"><span>⠿ Editor — arrastra para mover</span><button id="dock">Flotar</button></div>
+  <div id="tabs"><button class="on" data-t="content">Contenido</button><button data-t="design">Diseño</button></div>
+  <div id="forms">
+    <div class="tab on" id="content">
+      <label>Nombre completo</label><input data-k="name">
+      <label>Puesto / Título</label><input data-k="title">
+      <div class="row"><div><label>Email</label><input data-k="email"></div><div><label>Teléfono</label><input data-k="phone"></div></div>
+      <div class="row"><div><label>Ciudad</label><input data-k="city"></div><div><label>Web / LinkedIn</label><input data-k="web"></div></div>
+      <label>Foto</label><input type="file" id="photoFile" accept="image/*">
+      <h3>Secciones</h3>
+      <div id="sections"></div>
+      <div id="addbar">
+        <select id="newType"><option value="text">Texto libre</option><option value="entries">Lista de entradas (cargo, fechas…)</option><option value="tags">Etiquetas / lista corta</option></select>
+        <button class="btn" id="addSection">+ Nueva sección</button>
+      </div>
+    </div>
+    <div class="tab" id="design">
+      <label>Plantilla</label>
+      <select data-d="tpl"><option value="classic">Clásica</option><option value="modern">Moderna (barra lateral)</option><option value="minimal">Minimalista</option><option value="banner">Banner con color (2 columnas)</option><option value="side">Barra lateral oscura con foto</option><option value="right">Elegante (fechas a la derecha)</option><optgroup label="Nuevas"><option value="cinta">Lateral claro + cinta de color</option><option value="gris">Lateral oscuro + foto con marco</option><option value="color">Cabecera oscura + lateral de color</option><option value="foto">Lateral con foto redonda</option><option value="franja">Franja de color lateral</option><option value="linea">Una columna con línea de color</option><option value="barra">Barra superior + secciones con etiqueta</option><option value="limpia">Limpia en negro</option><option value="serif">Serif centrada</option><option value="centro">Cabecera centrada de color</option><option value="etiq">Secciones con etiqueta a la izquierda</option></optgroup><option value="free">Libre (zonas configurables)</option><option value="ats">ATS (una columna, texto plano)</option></select>
+      <h3>Diseño general de secciones</h3>
+      <label>Estilo de título (se puede cambiar por sección)</label>
+      <select data-d="tstyle"><option value="auto">Según plantilla (no tocar)</option><option value="line">Subrayado de color</option><option value="thin">Línea gris fina</option><option value="plain">Solo texto de color</option><option value="fill">Fondo de color (etiqueta)</option><option value="band">Fondo de color (banda ancha)</option><option value="box">Recuadro con título sobre el borde</option><option value="left">Título a la izquierda</option><option value="bar">Barra vertical</option><option value="none">Sin título</option></select>
+      <label>Fechas de las entradas</label>
+      <select data-d="dstyle"><option value="auto">Según plantilla</option><option value="right">A la derecha</option><option value="left">Columna izquierda</option><option value="line">Línea de tiempo</option></select>
+      <label>Habilidades / idiomas (niveles)</label>
+      <select data-d="lvl"><option value="auto">Según opciones de abajo</option><option value="chips">Etiquetas</option><option value="bars">Barras</option><option value="dots">Puntos</option><option value="list">Lista con viñetas</option><option value="text">Texto</option></select>
+      <h3>Plantilla Libre</h3>
+      <div class="row"><div><label>Cabecera</label><select data-d="hdr"><option value="plain">Simple</option><option value="line">Con línea</option><option value="soft">Fondo suave</option><option value="band">Color de acento</option><option value="dark">Color oscuro</option></select></div>
+      <div><label>Barra lateral</label><select data-d="sidePos"><option value="left">Izquierda</option><option value="right">Derecha</option><option value="none">Sin barra</option></select></div></div>
+      <div class="row"><div><label>Fondo de la barra</label><select data-d="tone"><option value="dark">Oscuro</option><option value="light">Claro</option><option value="accent">Acento</option><option value="none">Transparente</option></select></div>
+      <div><label>Borde de página</label><select data-d="edge"><option value="none">Ninguno</option><option value="left">Franja izquierda</option><option value="top">Franja superior</option></select></div></div>
+      <label>Ancho de la barra: <span id="swv"></span>%</label><input type="range" min="20" max="45" data-d="sideW">
+      <div class="row"><div><label>Foto</label><select data-d="pshape"><option value="circle">Redonda</option><option value="square">Cuadrada</option><option value="round">Esquinas suaves</option></select></div>
+      <div><label>Foto en</label><select data-d="ppos"><option value="side">Barra lateral</option><option value="head">Cabecera</option></select></div>
+      <div><label>Contacto en</label><select data-d="cpos"><option value="side">Barra lateral</option><option value="head">Cabecera</option></select></div></div>
+      <label>Estilos predefinidos (Libre)</label><select id="preset"><option value="">Elegir un estilo…</option></select>
+      <div id="designPreview" aria-live="polite">
+        <img id="designThumbnail" alt="Miniatura del diseño seleccionado">
+        <div><strong id="designName">Diseño seleccionado</strong><small>Miniatura ilustrativa generada para este diseño; no es una captura exacta.</small></div>
+      </div>
+      <div class="row"><label><input type="checkbox" data-d="hcenter" style="width:auto"> Cabecera centrada</label><label><input type="checkbox" data-d="divider" style="width:auto"> Línea divisoria</label><label><input type="checkbox" data-d="nameAcc" style="width:auto"> Nombre en color</label></div>
+      <label>Color de fondo de la página</label><input type="color" data-d="pbg">
+      <label>Color de acento</label><input type="color" data-d="accent">
+      <label>Color barra lateral (moderna)</label><input type="color" data-d="side">
+      <label>Tipografía</label>
+      <select data-d="font">
+        <option value="system-ui,sans-serif">Sans moderna</option>
+        <option value="Georgia,serif">Serif (Georgia)</option>
+        <option value="'Trebuchet MS',sans-serif">Trebuchet</option>
+        <option value="'Courier New',monospace">Mono</option>
+        <option value="Garamond,'Times New Roman',serif">Garamond</option>
+      </select>
+      <label>Tamaño de texto: <span id="fsv"></span>px</label><input type="range" min="10" max="18" data-d="fs">
+      <label>Espaciado entre secciones: <span id="gapv"></span>px</label><input type="range" min="4" max="32" data-d="gap">
+      <label>Alineación del texto</label>
+      <select data-d="align"><option value="justify">Justificado (bordes parejos)</option><option value="left">Izquierda</option></select>
+      <label>Espacio entre experiencias/entradas: <span id="egapv"></span>px</label><input type="range" min="0" max="40" data-d="egap">
+      <label><input type="checkbox" data-d="photo" style="width:auto"> Mostrar foto</label>
+      <label><input type="checkbox" data-d="bars" style="width:auto"> Barras de nivel en etiquetas (escribe <i>Nombre:80</i>)</label>
+      <label><input type="checkbox" data-d="plain" style="width:auto"> Habilidades e idiomas como texto simple</label>
+      <label><input type="checkbox" data-d="jsonld" style="width:auto"> Incluir metadatos JSON-LD (Schema.org)</label>
+      <div id="check"></div>
+      <label>CSS personalizado (avanzado)</label>
+      <textarea data-d="css" rows="6" placeholder=".cv h1{letter-spacing:2px}"></textarea>
+      <button class="btn gray" id="resetDesign" style="margin-top:10px">Restablecer diseño</button>
+    </div>
+  </div>
+  <div id="actions">
+    <button class="btn" id="print">Imprimir / PDF</button>
+    <button class="btn gray" id="export">Exportar JSON</button>
+    <button class="btn gray" id="exportJR">JSON Resume</button>
+    <button class="btn gray" id="import">Importar JSON</button>
+    <button class="btn gray" id="exportHtml">Descargar HTML</button>
+    <input type="file" id="importFile" accept=".json" hidden>
+  </div>
+</div>
+<div id="view"><div id="page" lang="es"></div></div>
+<style id="customCss"></style>
+
+<script src="js/app.js"></script>
+</body>
+</html>

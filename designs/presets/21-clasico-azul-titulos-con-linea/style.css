@@ -1,0 +1,4 @@
+/* Clásico azul, títulos con línea: preset-specific details; colors inherit from the editor. */
+.cv.preset-20 .fh .role{letter-spacing:.01em}
+.cv.preset-20 .fh.hc .hrow{text-align:center}
+.cv.preset-20 section.ts-thin>h2{border-bottom-width:1px}

@@ -1,0 +1,4 @@
+/* Cuadrícula con pestañas (azul): preset-specific details; colors inherit from the editor. */
+.cv.preset-0 .fh .role{letter-spacing:.01em}
+.cv.preset-0.dv .fb>aside{border-right:1px solid #cfd4dc}
+.cv.preset-0 section.ts-fill>h2{border-radius:2px}

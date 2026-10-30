@@ -1,0 +1,7 @@
+/* Clásica: layout-specific rules. */
+
+  .t-classic{padding:18mm}
+
+  .t-classic header{display:flex;gap:18px;align-items:center;border-bottom:3px solid var(--accent);padding-bottom:12px}
+
+  .t-classic .contact{margin-top:6px;color:#555}

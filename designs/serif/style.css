@@ -1,0 +1,16 @@
+/* Serif centrada: layout-specific rules. */
+
+  .t-B{padding:14mm 16mm}
+
+  .t-B .xh{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:8px;margin-bottom:4px}
+
+  .t-B .photo{border-radius:0;width:30mm;height:36mm}
+
+  .t-B .contact span{display:inline}
+.t-B .contact span+span::before{content:" | ";color:#999}
+
+  .v-serif{font-family:Georgia,serif}
+.v-serif .xh{flex-direction:column;text-align:center}
+.v-serif h1{color:var(--accent);font-weight:400}
+
+  .v-serif h2{border-bottom:1px solid var(--accent);text-transform:none;letter-spacing:0;font-size:1.2em;font-weight:400}

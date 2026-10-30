@@ -1,0 +1,13 @@
+/* Moderna (barra lateral): layout-specific rules. */
+
+  .t-modern{display:flex;min-height:297mm}
+
+  .t-modern aside{width:33%;background:var(--side);color:#fff;padding:14mm 8mm}
+
+  .t-modern aside h2{color:#fff;border-color:#fff6}
+
+  .t-modern aside .chips span{background:#fff2}
+
+  .t-modern main{flex:1;padding:14mm 10mm}
+
+  .t-modern .photo{display:block;margin:0 auto 12px}
