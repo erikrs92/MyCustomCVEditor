@@ -82,6 +82,8 @@
     <button class="btn gray" id="export">Exportar JSON</button>
     <button class="btn gray" id="exportJR">JSON Resume</button>
     <button class="btn gray" id="import">Importar JSON</button>
+    <button class="btn" id="importPdf">Importar PDF (LinkedIn)</button>
+    <input type="file" id="pdfFile" accept="application/pdf" hidden>
     <button class="btn gray" id="exportHtml">Descargar HTML</button>
     <input type="file" id="importFile" accept=".json" hidden>
   </div>
@@ -89,6 +91,9 @@
 <div id="view"><div id="page" lang="es"></div></div>
 <style id="customCss"></style>
 
+<script src="lib/pdf.min.js"></script>
+<script src="lib/pdf.worker.min.js"></script>
+<script src="lib/linkedin-parser.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -276,6 +276,36 @@ $('#importFile').onchange=e=>{
   const f=e.target.files[0];if(!f)return;
   f.text().then(content=>{try{const s=JSON.parse(content);state={data:normalize(s.data),design:{...defDesign,...s.design}};loadForm()}catch{alert('Archivo no válido')}});
 };
+async function pdfColumns(file){
+  pdfjsLib.GlobalWorkerOptions.workerSrc='lib/pdf.worker.min.js';
+  const pdf=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise;
+  const side=[],main=[];
+  for(let n=1;n<=pdf.numPages;n++){
+    const page=await pdf.getPage(n),w=page.getViewport({scale:1}).width;
+    const items=(await page.getTextContent()).items.filter(i=>i.str.trim());
+    for(const [col,test] of [[side,x=>x<w*.33],[main,x=>x>=w*.33]]){
+      const rows=[];
+      items.filter(i=>test(i.transform[4])).forEach(i=>{
+        const y=i.transform[5],row=rows.find(r=>Math.abs(r.y-y)<3);
+        row?row.items.push(i):rows.push({y,items:[i]});
+      });
+      rows.sort((a,b)=>b.y-a.y).forEach(r=>col.push(r.items.sort((a,b)=>a.transform[4]-b.transform[4]).map(i=>i.str).join(' ').replace(/\s+/g,' ').trim()));
+    }
+  }
+  return parseLinkedIn(side,main);
+}
+$('#importPdf').onclick=()=>$('#pdfFile').click();
+$('#pdfFile').onchange=async e=>{
+  const f=e.target.files[0];e.target.value='';if(!f)return;
+  if(!confirm('Esto reemplazará el contenido actual del CV con los datos del PDF. ¿Continuar?'))return;
+  try{
+    const d=await pdfColumns(f);
+    if(!d.name&&!d.exp.length)throw new Error('vacío');
+    state.data=normalize({...state.data,...d,sections:undefined});
+    loadForm();
+    alert('PDF importado. Revisa los datos: el formato de LinkedIn varía y puede requerir ajustes.');
+  }catch(err){alert('No se pudo leer el PDF. Asegúrate de que sea el PDF de perfil de LinkedIn ("Guardar como PDF").')}
+};
 $('#exportHtml').onclick=()=>{
   const css=[...document.styleSheets].flatMap(s=>[...s.cssRules].map(r=>r.cssText)).join('\n');
   const p=$('#page');
