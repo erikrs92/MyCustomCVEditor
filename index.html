@@ -12,6 +12,11 @@
 <div id="panel">
   <div id="dragbar"><span>⠿ Editor — arrastra para mover</span><button id="dock">Flotar</button></div>
   <div id="tabs"><button class="on" data-t="content">Contenido</button><button data-t="design">Diseño</button></div>
+  <div id="languageBar">
+    <label for="uiLanguage">Idioma de la interfaz</label>
+    <select id="uiLanguage"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option></select>
+    <small>El idioma cambia los títulos estándar del CV, no tus descripciones ni títulos personalizados.</small>
+  </div>
   <div id="forms">
     <div class="tab on" id="content">
       <label>Nombre completo</label><input data-k="name">
@@ -94,6 +99,7 @@
 <script src="lib/pdf.min.js"></script>
 <script src="lib/pdf.worker.min.js"></script>
 <script src="lib/linkedin-parser.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

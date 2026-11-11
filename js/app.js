@@ -36,6 +36,7 @@ state.design={...defDesign,...state.design};
 state.design.designId||=state.design.tpl;
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const t=I18n.text;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const chips=s=>s.split(',').map(x=>x.trim()).filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('');
 
@@ -79,7 +80,7 @@ function render(){
   };
   const sec=x=>{
     if(isEmpty(x))return '';
-    const h=`<h2>${esc(x.title)}</h2>`,c=`w-${x.width||'full'}${tcls(x)}`;
+    const h=`<h2>${esc(I18n.heading(x.title))}</h2>`,c=`w-${x.width||'full'}${tcls(x)}`;
     if(LAB.has(g.tpl))return `<section class="${c}"><div class="sx">${h}<div class="sb">${body(x)}</div></div></section>`;
     return `<section class="${c}">${h}<div class="sb c${x.cols||1}">${body(x)}</div></section>`;
   };
@@ -93,22 +94,22 @@ function render(){
     const noSide=g.sidePos==='none',zs={head:[],side:[],main:[],foot:[]};
     d.sections.forEach(x=>{let z=x.zone&&x.zone!=='auto'?x.zone:(x.type==='tags'?'side':'main');if(z==='side'&&noSide)z='main';zs[z].push(x)});
     const pHead=noSide||g.ppos==='head',cHead=noSide||g.cpos==='head',dkH=g.hdr==='band'||g.hdr==='dark';
-    const cs=`<section class="${g.tstyle!=='auto'?'ts-'+g.tstyle:''}"><h2>Contacto</h2><div class="sb"><div class="contact">${contact}</div></div></section>`;
+    const cs=`<section class="${g.tstyle!=='auto'?'ts-'+g.tstyle:''}"><h2>${t('Contacto')}</h2><div class="sb"><div class="contact">${contact}</div></div></section>`;
     const presetClass=/^preset-(\d+)$/.exec(g.designId||'');
     html=`<div class="cv t-free ps-${g.pshape} edge-${g.edge}${g.divider?' dv':''}${g.nameAcc?' na':''}${presetClass?' preset-'+presetClass[1]:''}" style="--sw:${g.sideW}%"><header class="fh h-${g.hdr}${dkH?' dk':''}${g.hcenter?' hc':''}"><div class="hrow">${pHead?photo:''}<div>${head}${cHead?`<div class="contact">${contact}</div>`:''}</div></div>${zs.head.length?Z(zs.head):''}</header><div class="fb${g.sidePos==='right'?' sr':''}">${noSide?'':`<aside class="tn-${g.tone}${g.tone==='dark'||g.tone==='accent'?' dk':''}">${pHead?'':photo}${cHead?'':cs}${Z(zs.side)}</aside>`}<main>${Z(zs.main)}</main></div>${zs.foot.length?`<footer class="ft">${Z(zs.foot)}</footer>`:''}</div>`;
   }else if(AS.has(g.tpl)){
-    html=`<div class="cv t-A v-${g.tpl}"><aside>${photo}<h2>Contacto</h2><div class="contact">${contact}</div>${tagsH}</aside><div class="xh">${head}</div><main>${othersH}</main></div>`;
+    html=`<div class="cv t-A v-${g.tpl}"><aside>${photo}<h2>${t('Contacto')}</h2><div class="contact">${contact}</div>${tagsH}</aside><div class="xh">${head}</div><main>${othersH}</main></div>`;
   }else if(BS.has(g.tpl)){
     html=`<div class="cv t-B v-${g.tpl}"><div class="xh"><div>${head}<div class="contact">${contact}</div></div>${photo}</div>${all}</div>`;
   }else if(g.tpl==='banner'){
     html=`<div class="cv t-banner"><header>${photo}<div class="hd"><h1>${esc(d.name)}</h1><div class="role">${esc(d.title)}</div><div class="contact">${contact}</div></div></header><div class="cols"><aside>${tagsH}</aside><main>${othersH}</main></div></div>`;
   }else if(g.tpl==='side'){
-    html=`<div class="cv t-side"><aside>${photo}${head}<h2>Contacto</h2><div class="contact">${contact}</div>${tagsH}</aside><main>${othersH}</main></div>`;
+    html=`<div class="cv t-side"><aside>${photo}${head}<h2>${t('Contacto')}</h2><div class="contact">${contact}</div>${tagsH}</aside><main>${othersH}</main></div>`;
   }else if(g.tpl==='right'){
     html=`<div class="cv t-right"><header>${head}<div class="contact">${contact}</div></header>${all}</div>`;
   }else if(g.tpl==='modern'){
     const side=tagsH,mainHtml=othersH;
-    html=`<div class="cv t-modern"><aside>${photo}<h2>Contacto</h2><div class="contact">${contact}</div>${side}</aside><main>${head}${mainHtml}</main></div>`;
+    html=`<div class="cv t-modern"><aside>${photo}<h2>${t('Contacto')}</h2><div class="contact">${contact}</div>${side}</aside><main>${head}${mainHtml}</main></div>`;
   }else if(g.tpl==='minimal'){
     html=`<div class="cv t-minimal">${photo}${head}<div class="contact">${contact}</div>${all}</div>`;
   }else if(ats){
@@ -124,7 +125,7 @@ function render(){
 }
 
 const split=s=>s.split(',').map(x=>x.trim()).filter(Boolean);
-const findSec=(re,type)=>state.data.sections.find(x=>re.test(x.title)&&(!type||x.type===type));
+const findSec=(re,type)=>state.data.sections.find(x=>re.test(I18n.canonicalHeading(x.title))&&(!type||x.type===type));
 function parts(){
   const sm=state.data.sections.find(x=>x.type==='text');
   const exp=findSec(/experienc|work|trabajo|laboral/i,'entries'),edu=findSec(/educaci|formaci|study|estudios/i,'entries');
@@ -156,6 +157,7 @@ function renderCheck(){
   if(g.css.trim())w.push('El CSS personalizado puede alterar la estructura.');
   $('#check').innerHTML='<b>Compatibilidad ATS</b><ul style="margin:6px 0 0;padding-left:18px">'+
     (w.length?w.map(x=>`<li class="warn">${esc(x)}</li>`).join(''):'<li class="ok">Sin problemas detectados.</li>')+'</ul>';
+  I18n.translatePanel();
 }
 const TYPES={text:'Texto',entries:'Entradas',tags:'Etiquetas'};
 const SEL=(i,f,cur,l)=>`<select data-s="${i}" data-f="${f}">${l.map(([k,v])=>`<option value="${k}"${k===cur?' selected':''}>${v}</option>`).join('')}</select>`;
@@ -177,11 +179,12 @@ function renderSections(){
       <div class="row" style="margin-top:6px"><button class="btn gray" data-imv="${i}:${j}:-1">↑</button><button class="btn gray" data-imv="${i}:${j}:1">↓</button><button class="btn red" data-idel="${i}:${j}">Eliminar</button></div>
     </div>`).join('')+`<button class="btn" data-iadd="${i}">+ Añadir entrada</button>`;
     else body=`<textarea data-s="${i}" data-f="text" rows="${x.type==='text'?5:2}" placeholder="${x.type==='tags'?'Separadas por coma':'Escribe aquí'}">${esc(x.text)}</textarea>`;
-    return `<div class="sec"><div class="sec-head"><span class="grip" draggable="true" data-grip="${i}" title="Arrastra para reordenar">⠿</span><input data-s="${i}" data-f="title" value="${esc(x.title)}" placeholder="Título de la sección">
+    return `<div class="sec"><div class="sec-head"><span class="grip" draggable="true" data-grip="${i}" title="Arrastra para reordenar">⠿</span><input data-s="${i}" data-f="title" value="${esc(I18n.heading(x.title))}" placeholder="Título de la sección">
       <span class="tag">${TYPES[x.type]}</span>
       <button class="btn gray" data-smv="${i}:-1">↑</button><button class="btn gray" data-smv="${i}:1">↓</button><button class="btn red" data-sdel="${i}">✕</button></div>
       <div class="sec-body">${layoutBox(x,i)}${body}</div></div>`;
   }).join('');
+  I18n.translatePanel();
 }
 function loadForm(){
   state.design.designId||=state.design.tpl;
@@ -220,7 +223,7 @@ document.addEventListener('click',e=>{
   if(D.iadd!==undefined)secs[+D.iadd].items.push({role:'',org:'',dates:'',desc:''});
   else if(D.idel!==undefined){const[i,j]=D.idel.split(':').map(Number);secs[i].items.splice(j,1)}
   else if(D.imv!==undefined){const[i,j,s]=D.imv.split(':').map(Number);changed=move(secs[i].items,j,s)}
-  else if(D.sdel!==undefined){if(confirm('¿Eliminar la sección "'+secs[+D.sdel].title+'"?'))secs.splice(+D.sdel,1);else changed=false}
+  else if(D.sdel!==undefined){if(confirm(t('¿Eliminar la sección "{title}"?',{title:I18n.heading(secs[+D.sdel].title)})))secs.splice(+D.sdel,1);else changed=false}
   else if(D.smv!==undefined){const[i,s]=D.smv.split(':').map(Number);changed=move(secs,i,s)}
   else changed=false;
   if(changed){renderSections();render()}
@@ -239,11 +242,11 @@ function syncDesignAssets(){
   const variantPath=validPreset?PRESET_ASSETS[i].css:'';
   if((variant.getAttribute('href')||'')!==variantPath){if(variantPath)variant.setAttribute('href',variantPath);else variant.removeAttribute('href')}
   const thumbPath=validPreset?PRESET_ASSETS[i].thumbnail:`designs/${base}/thumbnail.svg`;
-  const name=validPreset?PRESETS[i].n:$(`[data-d="tpl"] option[value="${base}"]`)?.textContent||base;
+  const name=validPreset?t(PRESETS[i].n):$(`[data-d="tpl"] option[value="${base}"]`)?.textContent||base;
   if(img.dataset.path!==thumbPath){img.dataset.path=thumbPath;img.src=thumbPath}
-  img.alt=`Miniatura: ${name}`;
+  img.alt=t('Miniatura: {name}',{name});
   $('#designName').textContent=name;
-  img.onerror=()=>{$('#designName').textContent=`${name} (miniatura no encontrada)`};
+  img.onerror=()=>{$('#designName').textContent=t('{name} (miniatura no encontrada)',{name})};
 }
 const applyP=i=>{const {n,c,...d}=PRESETS[i];Object.assign(state.design,PRESET_BASE,d);state.design.designId=`preset-${i}`;loadForm()};
 {const cs=[...new Set(PRESETS.map(x=>x.c))];[$('#preset'),$('[data-d=tpl]')].forEach((sel,k)=>cs.forEach(c=>{const g=document.createElement('optgroup');g.label=k?'Estilo · '+c:c;PRESETS.forEach((x,i)=>{if(x.c===c)g.append(new Option(x.n,k?'p'+i:i))});sel.append(g)}))}
@@ -255,7 +258,7 @@ document.addEventListener('drop',e=>{if(dragI===null)return;const s=e.target.clo
 document.addEventListener('dragend',()=>{dragI=null;$$('.sec').forEach(x=>x.classList.remove('over'))});
 $('#addSection').onclick=()=>{
   const type=$('#newType').value;
-  state.data.sections.push(mk('Nueva sección',type,type==='entries'?{items:[{role:'',org:'',dates:'',desc:''}]}:{}));
+  state.data.sections.push(mk(t('Nueva sección'),type,type==='entries'?{items:[{role:'',org:'',dates:'',desc:''}]}:{}));
   renderSections();render();
   const box=$('#forms');box.scrollTop=box.scrollHeight;
 };
@@ -263,7 +266,7 @@ $('#photoFile').onchange=e=>{
   const f=e.target.files[0];if(!f)return;
   const r=new FileReader();
   r.onload=()=>{state.data.photoData=r.result;state.design.photo=true;loadForm()};
-  r.onerror=()=>alert('No se pudo leer la foto. Intenta seleccionar el archivo de nuevo.');
+  r.onerror=()=>alert(t('No se pudo leer la foto. Intenta seleccionar el archivo de nuevo.'));
   r.readAsDataURL(f);
 };
 $('#resetDesign').onclick=()=>{state.design=structuredClone(defDesign);state.design.designId=state.design.tpl;loadForm()};
@@ -274,7 +277,7 @@ $('#exportJR').onclick=()=>download('resume.json',JSON.stringify(jsonResume(),nu
 $('#import').onclick=()=>$('#importFile').click();
 $('#importFile').onchange=e=>{
   const f=e.target.files[0];if(!f)return;
-  f.text().then(content=>{try{const s=JSON.parse(content);state={data:normalize(s.data),design:{...defDesign,...s.design}};loadForm()}catch{alert('Archivo no válido')}});
+  f.text().then(content=>{try{const s=JSON.parse(content);state={data:normalize(s.data),design:{...defDesign,...s.design}};loadForm()}catch{alert(t('Archivo no válido'))}});
 };
 async function pdfColumns(file){
   pdfjsLib.GlobalWorkerOptions.workerSrc='lib/pdf.worker.min.js';
@@ -297,14 +300,14 @@ async function pdfColumns(file){
 $('#importPdf').onclick=()=>$('#pdfFile').click();
 $('#pdfFile').onchange=async e=>{
   const f=e.target.files[0];e.target.value='';if(!f)return;
-  if(!confirm('Esto reemplazará el contenido actual del CV con los datos del PDF. ¿Continuar?'))return;
+  if(!confirm(t('Esto reemplazará el contenido actual del CV con los datos del PDF. ¿Continuar?')))return;
   try{
     const d=await pdfColumns(f);
     if(!d.name&&!d.exp.length)throw new Error('vacío');
     state.data=normalize({...state.data,...d,sections:undefined});
     loadForm();
-    alert('PDF importado. Revisa los datos: el formato de LinkedIn varía y puede requerir ajustes.');
-  }catch(err){alert('No se pudo leer el PDF. Asegúrate de que sea el PDF de perfil de LinkedIn ("Guardar como PDF").')}
+    alert(t('PDF importado. Revisa los datos: el formato de LinkedIn varía y puede requerir ajustes.'));
+  }catch(err){alert(t('No se pudo leer el PDF. Asegúrate de que sea el PDF de perfil de LinkedIn ("Guardar como PDF").'))}
 };
 $('#exportHtml').onclick=()=>{
   const css=[...document.styleSheets].flatMap(s=>[...s.cssRules].map(r=>r.cssText)).join('\n');
@@ -317,7 +320,7 @@ let pos=JSON.parse(localStorage.getItem(PK)||'{}');
 function applyPanel(){
   const f=!!pos.floating;
   panel.classList.toggle('floating',f);
-  $('#dock').textContent=(f?'Acoplar':'Flotar');
+  $('#dock').textContent=t(f?'Acoplar':'Flotar');
   if(f){
     const w=Math.min(pos.w||420,innerWidth),h=Math.min(pos.h||innerHeight*.8,innerHeight);
     panel.style.width=w+'px';panel.style.height=h+'px';
@@ -341,5 +344,13 @@ new ResizeObserver(()=>{
   if(pos.floating){pos.w=b.width;pos.h=b.height}else pos.dw=b.width;
   savePanel();
 }).observe(panel);
+$('#uiLanguage').onchange=e=>{
+  I18n.setLanguage(e.target.value);
+  I18n.translatePanel();
+  applyPanel();
+  renderSections();
+  render();
+};
+I18n.translatePanel();
 applyPanel();
 loadForm();
