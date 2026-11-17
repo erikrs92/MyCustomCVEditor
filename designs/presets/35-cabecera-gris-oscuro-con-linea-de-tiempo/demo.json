@@ -1,0 +1,118 @@
+{
+  "data": {
+    "name": "Alex Rivera",
+    "title": "Ingeniera de software",
+    "email": "alex@example.com",
+    "phone": "+00 123 456 789",
+    "city": "Ciudad de ejemplo",
+    "web": "example.com/portfolio",
+    "photoData": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCI+PHJlY3Qgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNlMmU4ZjAiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjYxIiByPSIyOSIgZmlsbD0iI2NiZDVlMSIvPjxwYXRoIGQ9Ik0yMyAxNjB2LTIwYTU3IDU3IDAgMCAxIDExNCAwdjIwIiBmaWxsPSIjM2EzZDQyIi8+PHBhdGggZD0iTTUwIDUzYTMwIDMwIDAgMCAxIDYwIDB2OUg1MCIgZmlsbD0iIzMzNDE1NSIvPjwvc3ZnPg==",
+    "sections": [
+      {
+        "id": "demo-profile",
+        "title": "Perfil",
+        "type": "text",
+        "text": "Datos ficticios de demostración. Profesional con experiencia en soluciones digitales y colaboración con equipos multidisciplinarios.",
+        "items": [],
+        "sectionKey": "profile",
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      },
+      {
+        "id": "demo-experience",
+        "title": "Experiencia",
+        "type": "entries",
+        "text": "",
+        "items": [
+          {
+            "role": "Ingeniera de software",
+            "org": "Estudio Horizonte (ficticio)",
+            "dates": "2022 - Actualidad",
+            "desc": "Coordinación de proyectos digitales y mejora de procesos.\nEntrega de soluciones accesibles junto a un equipo de cinco personas."
+          },
+          {
+            "role": "Desarrolladora web",
+            "org": "Laboratorio Norte (ficticio)",
+            "dates": "2019 - 2022",
+            "desc": "Participación en proyectos web, documentación y trabajo con clientes."
+          }
+        ],
+        "sectionKey": "experience",
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      },
+      {
+        "id": "demo-education",
+        "title": "Educación",
+        "type": "entries",
+        "text": "",
+        "items": [
+          {
+            "role": "Ingeniería informática",
+            "org": "Universidad de ejemplo (ficticia)",
+            "dates": "2015 - 2019",
+            "desc": ""
+          }
+        ],
+        "sectionKey": "education",
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      },
+      {
+        "id": "demo-certifications",
+        "title": "Certificaciones",
+        "type": "entries",
+        "text": "",
+        "items": [
+          {
+            "role": "Desarrollo web accesible",
+            "org": "Academia de ejemplo (ficticia)",
+            "dates": "2024",
+            "desc": "Certificación ilustrativa, sin validez real."
+          }
+        ],
+        "sectionKey": "certifications",
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      },
+      {
+        "id": "demo-skills",
+        "title": "Habilidades",
+        "type": "tags",
+        "text": "JavaScript:90, CSS:85, SQL:80",
+        "items": [],
+        "sectionKey": "skills",
+        "zone": "main",
+        "width": "half",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      },
+      {
+        "id": "demo-languages",
+        "title": "Idiomas",
+        "type": "tags",
+        "text": "Español:100, Inglés:80",
+        "items": [],
+        "sectionKey": "languages",
+        "zone": "main",
+        "width": "half",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "preset-11",
+  "design": {
+    "tpl": "free",
+    "accent": "#1e78c8",
+    "hdr": "soft",
+    "sidePos": "none",
+    "tstyle": "plain",
+    "dstyle": "line",
+    "ppos": "head",
+    "cpos": "head",
+    "lvl": "bars",
+    "designId": "preset-11"
+  },
+  "sections": [
+    {
+      "key": "profile",
+      "title": "Perfil",
+      "type": "text",
+      "layout": {
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    },
+    {
+      "key": "experience",
+      "title": "Experiencia",
+      "type": "entries",
+      "layout": {
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    },
+    {
+      "key": "education",
+      "title": "Educación",
+      "type": "entries",
+      "layout": {
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    },
+    {
+      "key": "certifications",
+      "title": "Certificaciones",
+      "type": "entries",
+      "layout": {
+        "zone": "main",
+        "width": "full",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    },
+    {
+      "key": "skills",
+      "title": "Habilidades",
+      "type": "tags",
+      "layout": {
+        "zone": "main",
+        "width": "half",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    },
+    {
+      "key": "languages",
+      "title": "Idiomas",
+      "type": "tags",
+      "layout": {
+        "zone": "main",
+        "width": "half",
+        "cols": "1",
+        "tstyle": "auto",
+        "lvl": "auto"
+      }
+    }
+  ]
+}

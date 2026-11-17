@@ -5,7 +5,9 @@
     "category": "Plantillas",
     "css": "designs/classic/style.css",
     "thumbnail": "designs/classic/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/classic/config.json",
+    "demo": "designs/classic/demo.json"
   },
   {
     "id": "modern",
@@ -13,7 +15,9 @@
     "category": "Plantillas",
     "css": "designs/modern/style.css",
     "thumbnail": "designs/modern/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/modern/config.json",
+    "demo": "designs/modern/demo.json"
   },
   {
     "id": "minimal",
@@ -21,7 +25,9 @@
     "category": "Plantillas",
     "css": "designs/minimal/style.css",
     "thumbnail": "designs/minimal/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/minimal/config.json",
+    "demo": "designs/minimal/demo.json"
   },
   {
     "id": "banner",
@@ -29,7 +35,9 @@
     "category": "Plantillas",
     "css": "designs/banner/style.css",
     "thumbnail": "designs/banner/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/banner/config.json",
+    "demo": "designs/banner/demo.json"
   },
   {
     "id": "side",
@@ -37,7 +45,9 @@
     "category": "Plantillas",
     "css": "designs/side/style.css",
     "thumbnail": "designs/side/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/side/config.json",
+    "demo": "designs/side/demo.json"
   },
   {
     "id": "right",
@@ -45,7 +55,9 @@
     "category": "Plantillas",
     "css": "designs/right/style.css",
     "thumbnail": "designs/right/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/right/config.json",
+    "demo": "designs/right/demo.json"
   },
   {
     "id": "cinta",
@@ -53,7 +65,9 @@
     "category": "Plantillas",
     "css": "designs/cinta/style.css",
     "thumbnail": "designs/cinta/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/cinta/config.json",
+    "demo": "designs/cinta/demo.json"
   },
   {
     "id": "gris",
@@ -61,7 +75,9 @@
     "category": "Plantillas",
     "css": "designs/gris/style.css",
     "thumbnail": "designs/gris/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/gris/config.json",
+    "demo": "designs/gris/demo.json"
   },
   {
     "id": "color",
@@ -69,7 +85,9 @@
     "category": "Plantillas",
     "css": "designs/color/style.css",
     "thumbnail": "designs/color/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/color/config.json",
+    "demo": "designs/color/demo.json"
   },
   {
     "id": "foto",
@@ -77,7 +95,9 @@
     "category": "Plantillas",
     "css": "designs/foto/style.css",
     "thumbnail": "designs/foto/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/foto/config.json",
+    "demo": "designs/foto/demo.json"
   },
   {
     "id": "franja",
@@ -85,7 +105,9 @@
     "category": "Plantillas",
     "css": "designs/franja/style.css",
     "thumbnail": "designs/franja/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/franja/config.json",
+    "demo": "designs/franja/demo.json"
   },
   {
     "id": "linea",
@@ -93,7 +115,9 @@
     "category": "Plantillas",
     "css": "designs/linea/style.css",
     "thumbnail": "designs/linea/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/linea/config.json",
+    "demo": "designs/linea/demo.json"
   },
   {
     "id": "barra",
@@ -101,7 +125,9 @@
     "category": "Plantillas",
     "css": "designs/barra/style.css",
     "thumbnail": "designs/barra/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/barra/config.json",
+    "demo": "designs/barra/demo.json"
   },
   {
     "id": "limpia",
@@ -109,7 +135,9 @@
     "category": "Plantillas",
     "css": "designs/limpia/style.css",
     "thumbnail": "designs/limpia/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/limpia/config.json",
+    "demo": "designs/limpia/demo.json"
   },
   {
     "id": "serif",
@@ -117,7 +145,9 @@
     "category": "Plantillas",
     "css": "designs/serif/style.css",
     "thumbnail": "designs/serif/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/serif/config.json",
+    "demo": "designs/serif/demo.json"
   },
   {
     "id": "centro",
@@ -125,7 +155,9 @@
     "category": "Plantillas",
     "css": "designs/centro/style.css",
     "thumbnail": "designs/centro/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/centro/config.json",
+    "demo": "designs/centro/demo.json"
   },
   {
     "id": "etiq",
@@ -133,7 +165,9 @@
     "category": "Plantillas",
     "css": "designs/etiq/style.css",
     "thumbnail": "designs/etiq/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/etiq/config.json",
+    "demo": "designs/etiq/demo.json"
   },
   {
     "id": "free",
@@ -141,7 +175,9 @@
     "category": "Plantillas",
     "css": "designs/free/style.css",
     "thumbnail": "designs/free/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/free/config.json",
+    "demo": "designs/free/demo.json"
   },
   {
     "id": "ats",
@@ -149,7 +185,9 @@
     "category": "Plantillas",
     "css": "designs/ats/style.css",
     "thumbnail": "designs/ats/thumbnail.svg",
-    "kind": "template"
+    "kind": "template",
+    "config": "designs/ats/config.json",
+    "demo": "designs/ats/demo.json"
   },
   {
     "id": "preset-0",
@@ -158,7 +196,9 @@
     "css": "designs/presets/01-cuadricula-con-pestanas-azul/style.css",
     "thumbnail": "designs/presets/01-cuadricula-con-pestanas-azul/thumbnail.svg",
     "kind": "preset",
-    "index": 0
+    "index": 0,
+    "config": "designs/presets/01-cuadricula-con-pestanas-azul/config.json",
+    "demo": "designs/presets/01-cuadricula-con-pestanas-azul/demo.json"
   },
   {
     "id": "preset-1",
@@ -167,7 +207,9 @@
     "css": "designs/presets/02-rosa-con-foto-redonda-arriba/style.css",
     "thumbnail": "designs/presets/02-rosa-con-foto-redonda-arriba/thumbnail.svg",
     "kind": "preset",
-    "index": 1
+    "index": 1,
+    "config": "designs/presets/02-rosa-con-foto-redonda-arriba/config.json",
+    "demo": "designs/presets/02-rosa-con-foto-redonda-arriba/demo.json"
   },
   {
     "id": "preset-2",
@@ -176,7 +218,9 @@
     "css": "designs/presets/03-verde-oscuro-barra-derecha/style.css",
     "thumbnail": "designs/presets/03-verde-oscuro-barra-derecha/thumbnail.svg",
     "kind": "preset",
-    "index": 2
+    "index": 2,
+    "config": "designs/presets/03-verde-oscuro-barra-derecha/config.json",
+    "demo": "designs/presets/03-verde-oscuro-barra-derecha/demo.json"
   },
   {
     "id": "preset-3",
@@ -185,7 +229,9 @@
     "css": "designs/presets/04-linea-de-tiempo-azul/style.css",
     "thumbnail": "designs/presets/04-linea-de-tiempo-azul/thumbnail.svg",
     "kind": "preset",
-    "index": 3
+    "index": 3,
+    "config": "designs/presets/04-linea-de-tiempo-azul/config.json",
+    "demo": "designs/presets/04-linea-de-tiempo-azul/demo.json"
   },
   {
     "id": "preset-4",
@@ -194,7 +240,9 @@
     "css": "designs/presets/05-beige-con-punto-y-linea/style.css",
     "thumbnail": "designs/presets/05-beige-con-punto-y-linea/thumbnail.svg",
     "kind": "preset",
-    "index": 4
+    "index": 4,
+    "config": "designs/presets/05-beige-con-punto-y-linea/config.json",
+    "demo": "designs/presets/05-beige-con-punto-y-linea/demo.json"
   },
   {
     "id": "preset-5",
@@ -203,7 +251,9 @@
     "css": "designs/presets/06-naranja-con-barra-derecha/style.css",
     "thumbnail": "designs/presets/06-naranja-con-barra-derecha/thumbnail.svg",
     "kind": "preset",
-    "index": 5
+    "index": 5,
+    "config": "designs/presets/06-naranja-con-barra-derecha/config.json",
+    "demo": "designs/presets/06-naranja-con-barra-derecha/demo.json"
   },
   {
     "id": "preset-6",
@@ -212,7 +262,9 @@
     "css": "designs/presets/07-crema-elegante-nombre-en-color/style.css",
     "thumbnail": "designs/presets/07-crema-elegante-nombre-en-color/thumbnail.svg",
     "kind": "preset",
-    "index": 6
+    "index": 6,
+    "config": "designs/presets/07-crema-elegante-nombre-en-color/config.json",
+    "demo": "designs/presets/07-crema-elegante-nombre-en-color/demo.json"
   },
   {
     "id": "preset-7",
@@ -221,7 +273,9 @@
     "css": "designs/presets/08-verde-lima-con-etiquetas-de-fecha/style.css",
     "thumbnail": "designs/presets/08-verde-lima-con-etiquetas-de-fecha/thumbnail.svg",
     "kind": "preset",
-    "index": 7
+    "index": 7,
+    "config": "designs/presets/08-verde-lima-con-etiquetas-de-fecha/config.json",
+    "demo": "designs/presets/08-verde-lima-con-etiquetas-de-fecha/demo.json"
   },
   {
     "id": "preset-8",
@@ -230,7 +284,9 @@
     "css": "designs/presets/09-clasica-negra-centrada/style.css",
     "thumbnail": "designs/presets/09-clasica-negra-centrada/thumbnail.svg",
     "kind": "preset",
-    "index": 8
+    "index": 8,
+    "config": "designs/presets/09-clasica-negra-centrada/config.json",
+    "demo": "designs/presets/09-clasica-negra-centrada/demo.json"
   },
   {
     "id": "preset-9",
@@ -239,7 +295,9 @@
     "css": "designs/presets/10-banda-azul-claro/style.css",
     "thumbnail": "designs/presets/10-banda-azul-claro/thumbnail.svg",
     "kind": "preset",
-    "index": 9
+    "index": 9,
+    "config": "designs/presets/10-banda-azul-claro/config.json",
+    "demo": "designs/presets/10-banda-azul-claro/demo.json"
   },
   {
     "id": "preset-10",
@@ -248,7 +306,9 @@
     "css": "designs/presets/11-minimal-negro-con-divisor/style.css",
     "thumbnail": "designs/presets/11-minimal-negro-con-divisor/thumbnail.svg",
     "kind": "preset",
-    "index": 10
+    "index": 10,
+    "config": "designs/presets/11-minimal-negro-con-divisor/config.json",
+    "demo": "designs/presets/11-minimal-negro-con-divisor/demo.json"
   },
   {
     "id": "preset-11",
@@ -257,7 +317,9 @@
     "css": "designs/presets/12-linea-de-tiempo-celeste-sin-barra/style.css",
     "thumbnail": "designs/presets/12-linea-de-tiempo-celeste-sin-barra/thumbnail.svg",
     "kind": "preset",
-    "index": 11
+    "index": 11,
+    "config": "designs/presets/12-linea-de-tiempo-celeste-sin-barra/config.json",
+    "demo": "designs/presets/12-linea-de-tiempo-celeste-sin-barra/demo.json"
   },
   {
     "id": "preset-12",
@@ -266,7 +328,9 @@
     "css": "designs/presets/13-celeste-con-puntos-de-nivel/style.css",
     "thumbnail": "designs/presets/13-celeste-con-puntos-de-nivel/thumbnail.svg",
     "kind": "preset",
-    "index": 12
+    "index": 12,
+    "config": "designs/presets/13-celeste-con-puntos-de-nivel/config.json",
+    "demo": "designs/presets/13-celeste-con-puntos-de-nivel/demo.json"
   },
   {
     "id": "preset-13",
@@ -275,7 +339,9 @@
     "css": "designs/presets/14-serif-doble-linea-centrada/style.css",
     "thumbnail": "designs/presets/14-serif-doble-linea-centrada/thumbnail.svg",
     "kind": "preset",
-    "index": 13
+    "index": 13,
+    "config": "designs/presets/14-serif-doble-linea-centrada/config.json",
+    "demo": "designs/presets/14-serif-doble-linea-centrada/demo.json"
   },
   {
     "id": "preset-14",
@@ -284,7 +350,9 @@
     "css": "designs/presets/15-barra-menta-con-perfil/style.css",
     "thumbnail": "designs/presets/15-barra-menta-con-perfil/thumbnail.svg",
     "kind": "preset",
-    "index": 14
+    "index": 14,
+    "config": "designs/presets/15-barra-menta-con-perfil/config.json",
+    "demo": "designs/presets/15-barra-menta-con-perfil/demo.json"
   },
   {
     "id": "preset-15",
@@ -293,7 +361,9 @@
     "css": "designs/presets/16-barra-azul-intenso/style.css",
     "thumbnail": "designs/presets/16-barra-azul-intenso/thumbnail.svg",
     "kind": "preset",
-    "index": 15
+    "index": 15,
+    "config": "designs/presets/16-barra-azul-intenso/config.json",
+    "demo": "designs/presets/16-barra-azul-intenso/demo.json"
   },
   {
     "id": "preset-16",
@@ -302,7 +372,9 @@
     "css": "designs/presets/17-rojo-con-titulos-rellenos/style.css",
     "thumbnail": "designs/presets/17-rojo-con-titulos-rellenos/thumbnail.svg",
     "kind": "preset",
-    "index": 16
+    "index": 16,
+    "config": "designs/presets/17-rojo-con-titulos-rellenos/config.json",
+    "demo": "designs/presets/17-rojo-con-titulos-rellenos/demo.json"
   },
   {
     "id": "preset-17",
@@ -311,7 +383,9 @@
     "css": "designs/presets/18-lila-con-titulos-en-banda/style.css",
     "thumbnail": "designs/presets/18-lila-con-titulos-en-banda/thumbnail.svg",
     "kind": "preset",
-    "index": 17
+    "index": 17,
+    "config": "designs/presets/18-lila-con-titulos-en-banda/config.json",
+    "demo": "designs/presets/18-lila-con-titulos-en-banda/demo.json"
   },
   {
     "id": "preset-18",
@@ -320,7 +394,9 @@
     "css": "designs/presets/19-dorado-con-barra-lateral/style.css",
     "thumbnail": "designs/presets/19-dorado-con-barra-lateral/thumbnail.svg",
     "kind": "preset",
-    "index": 18
+    "index": 18,
+    "config": "designs/presets/19-dorado-con-barra-lateral/config.json",
+    "demo": "designs/presets/19-dorado-con-barra-lateral/demo.json"
   },
   {
     "id": "preset-19",
@@ -329,7 +405,9 @@
     "css": "designs/presets/20-verde-azulado-con-foto/style.css",
     "thumbnail": "designs/presets/20-verde-azulado-con-foto/thumbnail.svg",
     "kind": "preset",
-    "index": 19
+    "index": 19,
+    "config": "designs/presets/20-verde-azulado-con-foto/config.json",
+    "demo": "designs/presets/20-verde-azulado-con-foto/demo.json"
   },
   {
     "id": "preset-20",
@@ -338,7 +416,9 @@
     "css": "designs/presets/21-clasico-azul-titulos-con-linea/style.css",
     "thumbnail": "designs/presets/21-clasico-azul-titulos-con-linea/thumbnail.svg",
     "kind": "preset",
-    "index": 20
+    "index": 20,
+    "config": "designs/presets/21-clasico-azul-titulos-con-linea/config.json",
+    "demo": "designs/presets/21-clasico-azul-titulos-con-linea/demo.json"
   },
   {
     "id": "preset-21",
@@ -347,7 +427,9 @@
     "css": "designs/presets/22-naranja-nombre-en-color/style.css",
     "thumbnail": "designs/presets/22-naranja-nombre-en-color/thumbnail.svg",
     "kind": "preset",
-    "index": 21
+    "index": 21,
+    "config": "designs/presets/22-naranja-nombre-en-color/config.json",
+    "demo": "designs/presets/22-naranja-nombre-en-color/demo.json"
   },
   {
     "id": "preset-22",
@@ -356,7 +438,9 @@
     "css": "designs/presets/23-cabecera-oscura-minimal/style.css",
     "thumbnail": "designs/presets/23-cabecera-oscura-minimal/thumbnail.svg",
     "kind": "preset",
-    "index": 22
+    "index": 22,
+    "config": "designs/presets/23-cabecera-oscura-minimal/config.json",
+    "demo": "designs/presets/23-cabecera-oscura-minimal/demo.json"
   },
   {
     "id": "preset-23",
@@ -365,7 +449,9 @@
     "css": "designs/presets/24-azul-petroleo-nombre-grande/style.css",
     "thumbnail": "designs/presets/24-azul-petroleo-nombre-grande/thumbnail.svg",
     "kind": "preset",
-    "index": 23
+    "index": 23,
+    "config": "designs/presets/24-azul-petroleo-nombre-grande/config.json",
+    "demo": "designs/presets/24-azul-petroleo-nombre-grande/demo.json"
   },
   {
     "id": "preset-24",
@@ -374,7 +460,9 @@
     "css": "designs/presets/25-azul-con-barra-vertical-en-titulos/style.css",
     "thumbnail": "designs/presets/25-azul-con-barra-vertical-en-titulos/thumbnail.svg",
     "kind": "preset",
-    "index": 24
+    "index": 24,
+    "config": "designs/presets/25-azul-con-barra-vertical-en-titulos/config.json",
+    "demo": "designs/presets/25-azul-con-barra-vertical-en-titulos/demo.json"
   },
   {
     "id": "preset-25",
@@ -383,7 +471,9 @@
     "css": "designs/presets/26-banda-amarilla-serif/style.css",
     "thumbnail": "designs/presets/26-banda-amarilla-serif/thumbnail.svg",
     "kind": "preset",
-    "index": 25
+    "index": 25,
+    "config": "designs/presets/26-banda-amarilla-serif/config.json",
+    "demo": "designs/presets/26-banda-amarilla-serif/demo.json"
   },
   {
     "id": "preset-26",
@@ -392,7 +482,9 @@
     "css": "designs/presets/27-crema-serif-con-fecha-en-linea/style.css",
     "thumbnail": "designs/presets/27-crema-serif-con-fecha-en-linea/thumbnail.svg",
     "kind": "preset",
-    "index": 26
+    "index": 26,
+    "config": "designs/presets/27-crema-serif-con-fecha-en-linea/config.json",
+    "demo": "designs/presets/27-crema-serif-con-fecha-en-linea/demo.json"
   },
   {
     "id": "preset-27",
@@ -401,7 +493,9 @@
     "css": "designs/presets/28-salmon-centrado-barra-derecha/style.css",
     "thumbnail": "designs/presets/28-salmon-centrado-barra-derecha/thumbnail.svg",
     "kind": "preset",
-    "index": 27
+    "index": 27,
+    "config": "designs/presets/28-salmon-centrado-barra-derecha/config.json",
+    "demo": "designs/presets/28-salmon-centrado-barra-derecha/demo.json"
   },
   {
     "id": "preset-28",
@@ -410,7 +504,9 @@
     "css": "designs/presets/29-verde-con-fechas-en-etiqueta/style.css",
     "thumbnail": "designs/presets/29-verde-con-fechas-en-etiqueta/thumbnail.svg",
     "kind": "preset",
-    "index": 28
+    "index": 28,
+    "config": "designs/presets/29-verde-con-fechas-en-etiqueta/config.json",
+    "demo": "designs/presets/29-verde-con-fechas-en-etiqueta/demo.json"
   },
   {
     "id": "preset-29",
@@ -419,7 +515,9 @@
     "css": "designs/presets/30-barra-clara-negro-y-barras/style.css",
     "thumbnail": "designs/presets/30-barra-clara-negro-y-barras/thumbnail.svg",
     "kind": "preset",
-    "index": 29
+    "index": 29,
+    "config": "designs/presets/30-barra-clara-negro-y-barras/config.json",
+    "demo": "designs/presets/30-barra-clara-negro-y-barras/demo.json"
   },
   {
     "id": "preset-30",
@@ -428,7 +526,9 @@
     "css": "designs/presets/31-barra-oscura-con-acento-amarillo/style.css",
     "thumbnail": "designs/presets/31-barra-oscura-con-acento-amarillo/thumbnail.svg",
     "kind": "preset",
-    "index": 30
+    "index": 30,
+    "config": "designs/presets/31-barra-oscura-con-acento-amarillo/config.json",
+    "demo": "designs/presets/31-barra-oscura-con-acento-amarillo/demo.json"
   },
   {
     "id": "preset-31",
@@ -437,7 +537,9 @@
     "css": "designs/presets/32-cabecera-oscura-titulos-rellenos/style.css",
     "thumbnail": "designs/presets/32-cabecera-oscura-titulos-rellenos/thumbnail.svg",
     "kind": "preset",
-    "index": 31
+    "index": 31,
+    "config": "designs/presets/32-cabecera-oscura-titulos-rellenos/config.json",
+    "demo": "designs/presets/32-cabecera-oscura-titulos-rellenos/demo.json"
   },
   {
     "id": "preset-32",
@@ -446,7 +548,9 @@
     "css": "designs/presets/33-barra-naranja-grande/style.css",
     "thumbnail": "designs/presets/33-barra-naranja-grande/thumbnail.svg",
     "kind": "preset",
-    "index": 32
+    "index": 32,
+    "config": "designs/presets/33-barra-naranja-grande/config.json",
+    "demo": "designs/presets/33-barra-naranja-grande/demo.json"
   },
   {
     "id": "preset-33",
@@ -455,7 +559,9 @@
     "css": "designs/presets/34-cabecera-oscura-titulos-azules/style.css",
     "thumbnail": "designs/presets/34-cabecera-oscura-titulos-azules/thumbnail.svg",
     "kind": "preset",
-    "index": 33
+    "index": 33,
+    "config": "designs/presets/34-cabecera-oscura-titulos-azules/config.json",
+    "demo": "designs/presets/34-cabecera-oscura-titulos-azules/demo.json"
   },
   {
     "id": "preset-34",
@@ -464,7 +570,9 @@
     "css": "designs/presets/35-cabecera-gris-oscuro-con-linea-de-tiempo/style.css",
     "thumbnail": "designs/presets/35-cabecera-gris-oscuro-con-linea-de-tiempo/thumbnail.svg",
     "kind": "preset",
-    "index": 34
+    "index": 34,
+    "config": "designs/presets/35-cabecera-gris-oscuro-con-linea-de-tiempo/config.json",
+    "demo": "designs/presets/35-cabecera-gris-oscuro-con-linea-de-tiempo/demo.json"
   },
   {
     "id": "preset-35",
@@ -473,7 +581,9 @@
     "css": "designs/presets/36-coral-con-barra-derecha-clara/style.css",
     "thumbnail": "designs/presets/36-coral-con-barra-derecha-clara/thumbnail.svg",
     "kind": "preset",
-    "index": 35
+    "index": 35,
+    "config": "designs/presets/36-coral-con-barra-derecha-clara/config.json",
+    "demo": "designs/presets/36-coral-con-barra-derecha-clara/demo.json"
   },
   {
     "id": "preset-36",
@@ -482,7 +592,9 @@
     "css": "designs/presets/37-barra-gris-violeta-con-foto/style.css",
     "thumbnail": "designs/presets/37-barra-gris-violeta-con-foto/thumbnail.svg",
     "kind": "preset",
-    "index": 36
+    "index": 36,
+    "config": "designs/presets/37-barra-gris-violeta-con-foto/config.json",
+    "demo": "designs/presets/37-barra-gris-violeta-con-foto/demo.json"
   },
   {
     "id": "preset-37",
@@ -491,7 +603,9 @@
     "css": "designs/presets/38-linea-de-tiempo-con-titulos-grandes/style.css",
     "thumbnail": "designs/presets/38-linea-de-tiempo-con-titulos-grandes/thumbnail.svg",
     "kind": "preset",
-    "index": 37
+    "index": 37,
+    "config": "designs/presets/38-linea-de-tiempo-con-titulos-grandes/config.json",
+    "demo": "designs/presets/38-linea-de-tiempo-con-titulos-grandes/demo.json"
   },
   {
     "id": "preset-38",
@@ -500,7 +614,9 @@
     "css": "designs/presets/39-cabecera-oscura-titulos-con-etiqueta/style.css",
     "thumbnail": "designs/presets/39-cabecera-oscura-titulos-con-etiqueta/thumbnail.svg",
     "kind": "preset",
-    "index": 38
+    "index": 38,
+    "config": "designs/presets/39-cabecera-oscura-titulos-con-etiqueta/config.json",
+    "demo": "designs/presets/39-cabecera-oscura-titulos-con-etiqueta/demo.json"
   },
   {
     "id": "preset-39",
@@ -509,7 +625,9 @@
     "css": "designs/presets/40-violeta-con-cabecera-suave-centrada/style.css",
     "thumbnail": "designs/presets/40-violeta-con-cabecera-suave-centrada/thumbnail.svg",
     "kind": "preset",
-    "index": 39
+    "index": 39,
+    "config": "designs/presets/40-violeta-con-cabecera-suave-centrada/config.json",
+    "demo": "designs/presets/40-violeta-con-cabecera-suave-centrada/demo.json"
   },
   {
     "id": "preset-40",
@@ -518,7 +636,9 @@
     "css": "designs/presets/41-cabecera-oscura-titulos-dorados/style.css",
     "thumbnail": "designs/presets/41-cabecera-oscura-titulos-dorados/thumbnail.svg",
     "kind": "preset",
-    "index": 40
+    "index": 40,
+    "config": "designs/presets/41-cabecera-oscura-titulos-dorados/config.json",
+    "demo": "designs/presets/41-cabecera-oscura-titulos-dorados/demo.json"
   },
   {
     "id": "preset-41",
@@ -527,7 +647,9 @@
     "css": "designs/presets/42-serif-con-lineas-finas/style.css",
     "thumbnail": "designs/presets/42-serif-con-lineas-finas/thumbnail.svg",
     "kind": "preset",
-    "index": 41
+    "index": 41,
+    "config": "designs/presets/42-serif-con-lineas-finas/config.json",
+    "demo": "designs/presets/42-serif-con-lineas-finas/demo.json"
   },
   {
     "id": "preset-42",
@@ -536,7 +658,9 @@
     "css": "designs/presets/43-naranja-centrado-dos-columnas/style.css",
     "thumbnail": "designs/presets/43-naranja-centrado-dos-columnas/thumbnail.svg",
     "kind": "preset",
-    "index": 42
+    "index": 42,
+    "config": "designs/presets/43-naranja-centrado-dos-columnas/config.json",
+    "demo": "designs/presets/43-naranja-centrado-dos-columnas/demo.json"
   },
   {
     "id": "preset-43",
@@ -545,6 +669,8 @@
     "css": "designs/presets/44-barra-centrada-negra/style.css",
     "thumbnail": "designs/presets/44-barra-centrada-negra/thumbnail.svg",
     "kind": "preset",
-    "index": 43
+    "index": 43,
+    "config": "designs/presets/44-barra-centrada-negra/config.json",
+    "demo": "designs/presets/44-barra-centrada-negra/demo.json"
   }
 ]

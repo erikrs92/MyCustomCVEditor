@@ -1,6 +1,10 @@
 const I18n=(()=>{
   const english={
     'Creador de CV':'CV Builder',
+    'Aplicar distribución':'Apply layout','Cargar demo del diseño':'Load design demo',
+    'La distribución ordena y añade secciones recomendadas vacías sin borrar tus textos. La demo reemplaza el contenido con datos ficticios, previa confirmación.':'The layout sorts and adds empty recommended sections without deleting your text. The demo replaces the content with fictional data after confirmation.',
+    'Esto reemplazará el contenido y los ajustes actuales con la demo de "{name}". Exporta tu JSON primero si deseas conservarlos. ¿Continuar?':'This will replace your current content and settings with the demo for "{name}". Export your JSON first if you want to keep them. Continue?',
+    'No se pudieron cargar los datos del diseño: {error}':'Could not load the design data: {error}',
     '⠿ Editor — arrastra para mover':'⠿ Editor — drag to move',
     'Flotar':'Float','Acoplar':'Dock','Contenido':'Content','Diseño':'Design',
     'Idioma de la interfaz':'Interface language',
