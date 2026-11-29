@@ -1,24 +1,11 @@
 # MyCustomCV
 
+**Español** | [English](README.en.md)
+
 Creador local de curriculums en HTML, CSS y JavaScript. Permite editar contenido,
 personalizar la distribucion y probar diferentes disenos con una vista previa.
 
 **No requiere servidor, instalacion ni conexion a Internet para su uso habitual.**
-
-## Inicio rapido
-
-1. Descarga o copia la carpeta completa del proyecto.
-2. Abre [index.html](index.html) en un navegador moderno con JavaScript habilitado.
-3. Si es tu primera vez, completa tus datos en **Contenido** y selecciona una
-   plantilla en **Diseno**. Si ya tienes un JSON exportado por MyCustomCV, pulsa
-   **Importar JSON** para recuperar tu CV sin escribirlo otra vez.
-4. Guarda una copia con **Exportar JSON** o utiliza **Imprimir / PDF**.
-
-Mantiene `css/`, `js/`, `designs/` y `lib/` junto al HTML. Copiar solamente
-`index.html` no es suficiente para ejecutar el editor.
-
-Node.js solo es necesario para regenerar el catalogo de disenos o ejecutar las
-pruebas; no es necesario para usar la aplicacion.
 
 ## Funcionalidades
 
@@ -38,6 +25,47 @@ pruebas; no es necesario para usar la aplicacion.
 Las plantillas base tienen distribuciones fijas; las opciones de zona se aplican
 a la plantilla Libre. Las miniaturas representan la distribucion y los colores,
 pero no son capturas exactas del CV.
+
+## Vista previa de las plantillas
+
+Capturas reales de los **63 disenos**, usando las demos ficticias de Alex Rivera.
+El GIF cambia automaticamente cada 3 segundos y muestra tres CV por diapositiva.
+Es compatible con GitHub; no tiene controles de slider ni necesita JavaScript.
+
+![Recorrido animado de los 63 disenos de CV](docs/previews/templates.gif)
+
+<details>
+<summary>Ver ejemplos estaticos en detalle</summary>
+
+Pulsa una imagen para verla ampliada, sin animacion.
+
+| Moderna (barra lateral) | Lateral con foto redonda | Verde oscuro, barra derecha |
+| --- | --- | --- |
+| [<img src="docs/previews/modern.png" width="240" alt="CV moderno con barra lateral oscura">](docs/previews/modern.png) | [<img src="docs/previews/foto.png" width="240" alt="CV con lateral violeta y foto redonda">](docs/previews/foto.png) | [<img src="docs/previews/preset-2.png" width="240" alt="CV verde oscuro con barra derecha">](docs/previews/preset-2.png) |
+
+| Lila con titulos en banda | Linea de tiempo celeste, sin barra | ATS (una columna, texto plano) |
+| --- | --- | --- |
+| [<img src="docs/previews/preset-17.png" width="240" alt="CV lila con titulos en banda">](docs/previews/preset-17.png) | [<img src="docs/previews/preset-11.png" width="240" alt="CV con linea de tiempo celeste sin barra lateral">](docs/previews/preset-11.png) | [<img src="docs/previews/ats.png" width="240" alt="CV ATS de una columna y texto plano">](docs/previews/ats.png) |
+
+</details>
+
+Las capturas usan titulos estandar en ingles; los textos de las demos conservan
+su idioma original. Son ejemplos, no datos personales ni credenciales reales.
+
+## Inicio rapido
+
+1. Descarga o copia la carpeta completa del proyecto.
+2. Abre [index.html](index.html) en un navegador moderno con JavaScript habilitado.
+3. Si es tu primera vez, completa tus datos en **Contenido** y selecciona una
+   plantilla en **Diseno**. Si ya tienes un JSON exportado por MyCustomCV, pulsa
+   **Importar JSON** para recuperar tu CV sin escribirlo otra vez.
+4. Guarda una copia con **Exportar JSON** o utiliza **Imprimir / PDF**.
+
+Mantiene `css/`, `js/`, `designs/` y `lib/` junto al HTML. Copiar solamente
+`index.html` no es suficiente para ejecutar el editor.
+
+Node.js solo es necesario para regenerar el catalogo de disenos o ejecutar las
+pruebas; no es necesario para usar la aplicacion.
 
 ## Trabajar con las plantillas y demos
 
