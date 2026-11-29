@@ -3,13 +3,13 @@
 **Español** | [English](README.en.md)
 
 Creador local de curriculums en HTML, CSS y JavaScript. Permite editar contenido,
-personalizar la distribucion y probar diferentes disenos con una vista previa.
+personalizar la distribucion y probar diferentes diseños con una vista previa.
 
 **No requiere servidor, instalacion ni conexion a Internet para su uso habitual.**
 
 ## Funcionalidades
 
-- **63 opciones de diseno:** 19 plantillas base y 44 estilos predefinidos.
+- **63 opciones de diseño:** 19 plantillas base y 44 estilos predefinidos.
 - Edicion de datos personales, foto y secciones.
 - Secciones de texto libre, listas de entradas y etiquetas.
 - Reordenamiento mediante flechas o arrastre.
@@ -17,7 +17,7 @@ personalizar la distribucion y probar diferentes disenos con una vista previa.
 - Plantilla **Libre**, con zonas de cabecera, lateral, contenido principal y pie.
 - Anchos de seccion y columnas de contenido configurables.
 - Titulos con diferentes estilos y niveles con etiquetas, barras o puntos.
-- Miniaturas ilustrativas y datos ficticios de demostracion por diseno.
+- Miniaturas ilustrativas y datos ficticios de demostracion por diseño.
 - Interfaz en espanol e ingles.
 - Plantilla ATS, comprobaciones orientativas y metadatos JSON-LD opcionales.
 - Editor acoplable o flotante.
@@ -28,11 +28,11 @@ pero no son capturas exactas del CV.
 
 ## Vista previa de las plantillas
 
-Capturas reales de los **63 disenos**, usando las demos ficticias de Alex Rivera.
+Capturas reales de los **63 diseños**, usando las demos ficticias de Alex Rivera.
 El GIF cambia automaticamente cada 3 segundos y muestra tres CV por diapositiva.
 Es compatible con GitHub; no tiene controles de slider ni necesita JavaScript.
 
-![Recorrido animado de los 63 disenos de CV](docs/previews/templates.gif)
+![Recorrido animado de los 63 diseños de CV](docs/previews/templates.gif)
 
 <details>
 <summary>Ver ejemplos estaticos en detalle</summary>
@@ -57,32 +57,32 @@ su idioma original. Son ejemplos, no datos personales ni credenciales reales.
 1. Descarga o copia la carpeta completa del proyecto.
 2. Abre [index.html](index.html) en un navegador moderno con JavaScript habilitado.
 3. Si es tu primera vez, completa tus datos en **Contenido** y selecciona una
-   plantilla en **Diseno**. Si ya tienes un JSON exportado por MyCustomCV, pulsa
+   plantilla en **diseño**. Si ya tienes un JSON exportado por MyCustomCV, pulsa
    **Importar JSON** para recuperar tu CV sin escribirlo otra vez.
 4. Guarda una copia con **Exportar JSON** o utiliza **Imprimir / PDF**.
 
 Mantiene `css/`, `js/`, `designs/` y `lib/` junto al HTML. Copiar solamente
 `index.html` no es suficiente para ejecutar el editor.
 
-Node.js solo es necesario para regenerar el catalogo de disenos o ejecutar las
+Node.js solo es necesario para regenerar el catalogo de diseños o ejecutar las
 pruebas; no es necesario para usar la aplicacion.
 
 ## Trabajar con las plantillas y demos
 
-Seleccionar otra plantilla cambia el diseno, **no reemplaza tus datos**.
+Seleccionar otra plantilla cambia el diseño, **no reemplaza tus datos**.
 
-En la pestana **Diseno** hay dos acciones independientes:
+En la pestana **diseño** hay dos acciones independientes:
 
 | Accion | Resultado |
 | --- | --- |
 | **Aplicar distribucion** | Ordena las secciones reconocidas, aplica su distribucion recomendada y agrega las que faltan como secciones vacias. Conserva textos, entradas, foto y ajustes generales. |
-| **Cargar demo del diseno** | Reemplaza el contenido y los ajustes por la muestra del diseno seleccionado, despues de pedir confirmacion. |
+| **Cargar demo del diseño** | Reemplaza el contenido y los ajustes por la muestra del diseño seleccionado, despues de pedir confirmacion. |
 
 Las secciones personalizadas y duplicadas no se eliminan al aplicar una
 distribucion. Las secciones vacias permanecen en el editor, pero no se muestran
 en el CV hasta que tengan contenido.
 
-Las demos utilizan a **Alex Rivera**, con perfiles ficticios de software, diseno
+Las demos utilizan a **Alex Rivera**, con perfiles ficticios de software, diseño
 o gestion de proyectos. Sus empresas, estudios y certificaciones son ejemplos,
 no credenciales reales.
 
@@ -106,7 +106,7 @@ JSON mediante `fetch()`.
 
 ## Guardado, importacion y exportacion
 
-- **Guardado automatico:** el contenido y el diseno se guardan en `localStorage`
+- **Guardado automatico:** el contenido y el diseño se guardan en `localStorage`
   del navegador; el idioma y la posicion del editor tambien se recuerdan.
 - **Exportar JSON:** descarga el contenido y los ajustes para respaldarlos o
   recuperarlos mediante **Importar JSON**.
@@ -133,7 +133,7 @@ escribir todo manualmente:
 3. Confirma el reemplazo del contenido actual.
 4. Revisa los datos importados y corrige nombres, fechas, secciones o textos
    que no se hayan interpretado correctamente.
-5. Personaliza el diseno y utiliza **Exportar JSON** para guardar el resultado
+5. Personaliza el diseño y utiliza **Exportar JSON** para guardar el resultado
    editable.
 
 Aunque el boton menciona LinkedIn, **puedes probar PDF de otras fuentes**.
@@ -142,7 +142,7 @@ otros formatos, distribuciones de columnas o encabezados pueden producir
 resultados incompletos, incorrectos o un error de importacion.
 
 El PDF debe contener texto seleccionable. **No incluye OCR** para convertir
-escaneos o imagenes en texto. Tampoco reproduce el diseno original del PDF:
+escaneos o imagenes en texto. Tampoco reproduce el diseño original del PDF:
 intenta recuperar contenido para presentarlo con las plantillas de MyCustomCV.
 La lectura del archivo se realiza localmente, sin subirlo a un servidor.
 
@@ -157,7 +157,7 @@ cuando quieras, **sin Internet, cuentas ni servidor**:
    el editor muestra datos de ejemplo para empezar.
 2. Reemplaza esos datos por los tuyos: nombre, contacto, perfil, experiencia,
    educacion y las demas secciones que necesites. Puedes agregar una foto.
-3. Selecciona y personaliza tu diseno; revisa el resultado en la vista previa.
+3. Selecciona y personaliza tu diseño; revisa el resultado en la vista previa.
 4. Pulsa **Exportar JSON**. El navegador descargara un archivo llamado `cv.json`:
    ese es tu respaldo editable.
 5. Guardalo donde prefieras. Puedes renombrarlo, por ejemplo,
@@ -171,7 +171,7 @@ con el contenido y los ajustes de tu CV.
 1. Abre [index.html](index.html), aunque estes sin conexion.
 2. Pulsa **Importar JSON** y selecciona el archivo que exportaste anteriormente
    con **Exportar JSON**.
-3. El editor recupera tus datos, secciones, foto y ajustes de diseno.
+3. El editor recupera tus datos, secciones, foto y ajustes de diseño.
    **No tienes que volver a llenar todo desde cero.**
 4. Edita lo que necesites y revisa la vista previa.
 5. Pulsa nuevamente **Exportar JSON** para guardar una version actualizada.
@@ -260,12 +260,12 @@ mycustomcv/
     └── design-content.test.cjs
 ```
 
-El funcionamiento es compartido: cada diseno aporta datos y CSS, no una copia
+El funcionamiento es compartido: cada diseño aporta datos y CSS, no una copia
 independiente del motor JavaScript.
 
-## Personalizar un diseno
+## Personalizar un diseño
 
-Cada carpeta de diseno contiene:
+Cada carpeta de diseño contiene:
 
 - `style.css`: reglas visuales de la plantilla o del preset.
 - `thumbnail.svg`: miniatura ilustrativa.
