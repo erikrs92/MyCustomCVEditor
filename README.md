@@ -285,3 +285,23 @@ y correspondencia entre los JSON y el catalogo generado.
 Para revisar la experiencia completa, abre el HTML directamente y comprueba las
 demos, el cambio de idioma, la carga de foto y la exportacion. La paginacion
 depende del contenido y debe revisarse tambien en la vista de impresion.
+
+## Licencia
+
+El codigo propio de MyCustomCV se publica bajo la licencia
+**BSD Zero Clause (0BSD)**. Consulta [LICENSE](LICENSE).
+
+Puedes usarlo, copiarlo, modificarlo y redistribuirlo para cualquier fin,
+incluido el uso comercial, gratuitamente o cobrando. No exige atribucion,
+publicar tus modificaciones ni distribuirlas bajo la misma licencia.
+El software se ofrece sin garantias.
+
+Esta licencia no sustituye las licencias de componentes de terceros.
+En particular, [PDF.js](https://mozilla.github.io/pdf.js/), incluido en
+[lib/pdf.min.js](lib/pdf.min.js) y
+[lib/pdf.worker.min.js](lib/pdf.worker.min.js), conserva la licencia
+[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) y los avisos de Mozilla
+Foundation presentes en sus archivos. Respeta sus condiciones al redistribuirlo.
+
+La licencia del proyecto tampoco cambia los derechos sobre los datos personales,
+las fotos o el contenido que cada usuario incorpora a su CV.
